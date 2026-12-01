@@ -148,3 +148,127 @@ Create a cinematic ultra-realistic photo of a stylish young man sitting near a g
 </body>
 </html><div class="social">Instagram &nbsp; • &nbsp; YouTube &nbsp; • &nbsp; Facebook</div>
 </footer>
+<!-- White Lion Trending Template -->
+<div class="template-card">
+
+  <img src="file_000000003fc88211916bb43333a01b7b.png"
+       alt="White Lion AI Photo Template"
+       class="template-image">
+
+  <div class="prompt-box">
+
+    <button class="copy-btn"
+      onclick="copyPrompt(this)">
+      📋 Copy Prompt
+    </button>
+
+    <div class="prompt-text">
+Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo as the primary identity reference.
+
+Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, skin tone, age, expression, and overall identity with maximum accuracy. Do not change or beautify the face.
+
+A stylish young man standing beside a majestic anthropomorphic white lion. The lion has a large realistic white mane, wears a premium white luxury suit with a white shirt, dark sunglasses, and a thick golden chain. The lion's large white paw rests naturally on the man's shoulder.
+
+The man wears a light pink full-sleeve shirt with the sleeves slightly rolled up, black trousers, and a premium wristwatch. Keep his face and identity exactly like the reference image.
+
+A beautiful beige luxury building with elegant decorative wooden lattice doors, warm architectural details, greenery and plants around the entrance. Natural outdoor daylight, realistic shadows, premium cinematic atmosphere, softly blurred background.
+
+Ultra-realistic 8K DSLR photography, sharp facial details, natural skin texture, realistic hair and clothing, detailed lion fur, professional lighting, cinematic depth of field, premium color grading, realistic proportions, high-end Photoshop editing, Instagram viral portrait style.
+
+Vertical 4:5 portrait composition. Keep both the man and lion clearly visible.
+
+Negative prompt: No face change, no identity change, no different hairstyle, no extra people, no distorted hands, no extra fingers, no duplicate body parts, no deformed lion, no blurry face, no cartoon effect, no plastic skin, no unnatural anatomy, no watermark, no text, no unwanted objects.
+    </div>
+  </div>
+
+  <button class="full-prompt-btn"
+    onclick="togglePrompt(this)">
+    👁️ View Full Prompt
+  </button>
+
+</div>
+
+<style>
+.template-card{
+  background:#fff;
+  margin:20px auto;
+  max-width:600px;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 4px 18px rgba(0,0,0,.12);
+}
+
+.template-image{
+  width:100%;
+  display:block;
+}
+
+.prompt-box{
+  position:relative;
+  background:#f1f1f1;
+  padding:25px 18px 18px;
+}
+
+.prompt-text{
+  max-height:170px;
+  overflow:hidden;
+  white-space:pre-line;
+  font-family:monospace;
+  font-size:14px;
+  line-height:1.8;
+  color:#333;
+}
+
+.copy-btn{
+  position:absolute;
+  right:15px;
+  top:15px;
+  border:0;
+  background:#5b4be7;
+  color:#fff;
+  padding:12px 18px;
+  border-radius:10px;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  z-index:2;
+}
+
+.full-prompt-btn{
+  display:block;
+  width:90%;
+  margin:15px auto 20px;
+  border:0;
+  background:#ed1717;
+  color:white;
+  padding:13px;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.full-prompt-btn:hover{
+  opacity:.9;
+}
+</style>
+
+<script>
+function copyPrompt(button){
+  const text = button.parentElement
+                    .querySelector(".prompt-text")
+                    .innerText;
+
+  navigator.clipboard.writeText(text);
+
+  const oldText = button.innerText;
+  button.innerText = "✅ Copied!";
+
+  setTimeout(() => {
+    button.innerText = oldText;
+  }, 1500);
+}
+
+function togglePrompt(button){
+  const card = button.closest(".template-card");
+  const text = card.querySelector(".
