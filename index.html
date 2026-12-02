@@ -1,549 +1,536 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Search Console -->
+<meta name="google-site-verification"
+content="5rMa1X7DR4jp2Oioc0vx9G8ufbAsHBUVJO94RQ3ej1M" />
+
+<!-- AdSense -->
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7340869141680293"
+crossorigin="anonymous"></script>
 
 <title>Nishu Editz — AI Photo & Video Editing</title>
 
 <meta name="description"
-content="Nishu Editz — Trending AI Photo Prompts, AI Video Prompts, CapCut Templates, VN Templates and editing resources.">
+content="Nishu Editz - AI Photo Editing, AI Video Editing, CapCut & VN Templates, Presets and Editing Resources.">
 
 <style>
+
 *{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
 }
 
 body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:#f5f7fa;
-  color:#171717;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f5f5;
+    color:#222;
 }
 
-/* TOP HEADER */
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* HEADER */
+
+header{
+    background:#fff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
 
 .top-header{
-  background:#fff;
-  border-bottom:1px solid #e8e8e8;
-  position:sticky;
-  top:0;
-  z-index:1000;
+    max-width:1200px;
+    margin:auto;
+    padding:14px 18px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
 }
-
-.header{
-  max-width:1200px;
-  margin:auto;
-  height:68px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 18px;
-}
-
-/* LOGO */
 
 .logo{
-  text-decoration:none;
-  font-size:25px;
-  font-weight:900;
-  color:#111;
-  white-space:nowrap;
+    font-size:25px;
+    font-weight:900;
+    color:#f45100;
+    letter-spacing:1px;
 }
 
-.logo span{
-  background:#f45100;
-  color:#fff;
-  padding:5px 9px;
-  border-radius:5px;
+.tagline{
+    font-size:11px;
+    color:#777;
+    margin-top:3px;
 }
 
-/* SEARCH */
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
 
 .search{
-  width:310px;
-  position:relative;
+    display:flex;
+    border:1px solid #ddd;
+    border-radius:30px;
+    overflow:hidden;
+    background:#fff;
 }
 
 .search input{
-  width:100%;
-  height:42px;
-  border:1px solid #ddd;
-  border-radius:22px;
-  padding:0 45px 0 17px;
-  outline:none;
-  font-size:14px;
-  background:#f7f7f7;
+    width:150px;
+    padding:9px 12px;
+    border:0;
+    outline:0;
+    font-size:13px;
 }
 
 .search button{
-  position:absolute;
-  right:5px;
-  top:4px;
-  width:34px;
-  height:34px;
-  border:0;
-  border-radius:50%;
-  background:#f45100;
-  color:white;
-  cursor:pointer;
+    border:0;
+    background:#f45100;
+    color:white;
+    padding:0 14px;
+    cursor:pointer;
+    font-weight:bold;
 }
 
-/* THREE DOT */
-
 .menu-btn{
-  border:0;
-  background:transparent;
-  font-size:28px;
-  cursor:pointer;
-  padding:5px 10px;
+    width:42px;
+    height:42px;
+    border:0;
+    background:#111;
+    color:#fff;
+    border-radius:50%;
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#111;
+}
+
+.nav-inner{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    padding:13px 17px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#f45100;
 }
 
 /* MENU */
 
-.menu{
-  display:none;
-  position:absolute;
-  right:18px;
-  top:60px;
-  width:220px;
-  background:#fff;
-  border-radius:12px;
-  box-shadow:0 8px 30px rgba(0,0,0,.15);
-  overflow:hidden;
+.dropdown{
+    display:none;
+    position:absolute;
+    right:18px;
+    top:70px;
+    width:210px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,.2);
+    overflow:hidden;
+    z-index:2000;
 }
 
-.menu a{
-  display:block;
-  padding:14px 18px;
-  text-decoration:none;
-  color:#222;
-  font-weight:600;
+.dropdown a{
+    display:block;
+    padding:13px 16px;
+    color:#222;
+    border-bottom:1px solid #eee;
 }
 
-.menu a:hover{
-  background:#f45100;
-  color:#fff;
+.dropdown a:hover{
+    background:#f45100;
+    color:#fff;
 }
 
-/* NAV */
-
-.nav{
-  background:#111;
-}
-
-.nav-inner{
-  max-width:1200px;
-  margin:auto;
-  display:flex;
-  align-items:center;
-  gap:28px;
-  padding:13px 18px;
-}
-
-.nav a{
-  color:#fff;
-  text-decoration:none;
-  font-size:14px;
-  font-weight:600;
+.dropdown.show{
+    display:block;
 }
 
 /* HERO */
 
 .hero{
-  max-width:1200px;
-  margin:30px auto;
-  padding:0 18px;
+    max-width:1200px;
+    margin:25px auto;
+    padding:35px 22px;
+    background:linear-gradient(135deg,#111,#2b2b2b);
+    color:#fff;
+    border-radius:18px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
 }
 
-.hero-box{
-  min-height:300px;
-  border-radius:18px;
-  padding:42px;
-  background:linear-gradient(135deg,#171717,#333);
-  color:#fff;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:30px;
-  overflow:hidden;
-}
-
-.hero-text{
-  max-width:650px;
+.hero:after{
+    content:"";
+    position:absolute;
+    width:220px;
+    height:220px;
+    right:-80px;
+    top:-80px;
+    background:#f45100;
+    opacity:.15;
+    border-radius:50%;
 }
 
 .badge{
-  display:inline-block;
-  background:#f45100;
-  padding:8px 13px;
-  border-radius:20px;
-  font-size:12px;
-  font-weight:bold;
-  margin-bottom:16px;
+    display:inline-block;
+    background:#f45100;
+    padding:7px 13px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:15px;
 }
 
 .hero h1{
-  font-size:42px;
-  line-height:1.1;
-  margin-bottom:15px;
+    font-size:34px;
+    margin-bottom:10px;
 }
 
 .hero p{
-  color:#ddd;
-  line-height:1.7;
-  font-size:16px;
+    color:#ddd;
+    max-width:650px;
+    margin:auto;
+    line-height:1.6;
 }
 
 .hero-buttons{
-  margin-top:23px;
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
+    margin-top:22px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
 }
 
 .btn{
-  display:inline-block;
-  padding:12px 20px;
-  border-radius:8px;
-  text-decoration:none;
-  font-weight:bold;
+    display:inline-block;
+    padding:12px 20px;
+    border-radius:25px;
+    background:#f45100;
+    color:#fff;
+    font-weight:bold;
+    font-size:14px;
 }
 
-.btn-orange{
-  background:#f45100;
-  color:#fff;
+.btn.dark{
+    background:#fff;
+    color:#111;
 }
 
-.btn-white{
-  background:#fff;
-  color:#111;
-}
-
-/* MAIN */
+/* CONTAINER */
 
 .container{
-  max-width:1200px;
-  margin:auto;
-  padding:0 18px 50px;
+    max-width:1200px;
+    margin:35px auto;
+    padding:0 18px;
 }
 
-/* SECTION */
-
-.section{
-  margin-top:38px;
+.section-title{
+    text-align:center;
+    margin-bottom:22px;
 }
 
-.section-head{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  margin-bottom:18px;
+.section-title h2{
+    font-size:26px;
 }
 
-.section-head h2{
-  font-size:25px;
-}
-
-.view-all{
-  color:#f45100;
-  text-decoration:none;
-  font-weight:bold;
+.section-title p{
+    color:#777;
+    margin-top:7px;
+    font-size:14px;
 }
 
 /* CATEGORY */
 
 .categories{
-  display:grid;
-  grid-template-columns:repeat(5,1fr);
-  gap:14px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:15px;
 }
 
 .category{
-  background:#fff;
-  border-radius:12px;
-  padding:20px 12px;
-  text-align:center;
-  text-decoration:none;
-  color:#222;
-  box-shadow:0 2px 12px rgba(0,0,0,.06);
-  transition:.2s;
+    background:#fff;
+    border-radius:15px;
+    padding:22px 12px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,.07);
+    transition:.2s;
 }
 
 .category:hover{
-  transform:translateY(-3px);
+    transform:translateY(-4px);
 }
 
-.category-icon{
-  font-size:30px;
-  margin-bottom:8px;
+.category .icon{
+    font-size:30px;
+    margin-bottom:8px;
 }
 
-.category-name{
-  font-weight:bold;
-  font-size:14px;
+.category h3{
+    font-size:15px;
 }
 
-/* PROMPT GRID */
+.category p{
+    color:#777;
+    font-size:11px;
+    margin-top:5px;
+}
+
+/* TRENDING */
 
 .cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
 }
-
-/* CARD */
 
 .card{
-  background:#fff;
-  border-radius:14px;
-  overflow:hidden;
-  box-shadow:0 3px 15px rgba(0,0,0,.08);
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 4px 16px rgba(0,0,0,.08);
 }
 
-.card-image{
-  width:100%;
-  height:220px;
-  object-fit:cover;
-  display:block;
+.card-top{
+    height:7px;
+    background:#f45100;
 }
 
 .card-body{
-  padding:17px;
+    padding:20px;
 }
 
-.card-tag{
-  display:inline-block;
-  background:#fff0e9;
-  color:#f45100;
-  font-size:11px;
-  font-weight:bold;
-  padding:6px 9px;
-  border-radius:20px;
-  margin-bottom:10px;
+.card-icon{
+    font-size:30px;
+    margin-bottom:10px;
 }
 
 .card h3{
-  font-size:18px;
-  margin-bottom:9px;
+    margin-bottom:8px;
 }
 
 .card p{
-  color:#777;
-  font-size:13px;
-  line-height:1.5;
-  margin-bottom:15px;
+    color:#666;
+    font-size:13px;
+    line-height:1.5;
 }
 
-.card-buttons{
-  display:flex;
-  gap:8px;
+.card-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 16px;
+    background:#111;
+    color:#fff;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:bold;
 }
 
-.card-buttons a,
-.card-buttons button{
-  flex:1;
-  text-align:center;
-  border:0;
-  border-radius:7px;
-  padding:10px 7px;
-  font-size:12px;
-  font-weight:bold;
-  cursor:pointer;
+.card-btn:hover{
+    background:#f45100;
 }
 
-.view-btn{
-  background:#f45100;
-  color:#fff;
-  text-decoration:none;
+/* AD SPACE */
+
+.ad-box{
+    max-width:1200px;
+    min-height:90px;
+    margin:25px auto;
+    padding:15px;
+    text-align:center;
 }
 
-.copy-btn{
-  background:#eee;
-  color:#222;
+/* ABOUT */
+
+.about{
+    background:#fff;
+    border-radius:16px;
+    padding:28px;
+    box-shadow:0 4px 15px rgba(0,0,0,.06);
 }
 
-/* FEATURE */
-
-.feature{
-  margin-top:40px;
-  background:#fff;
-  border-radius:15px;
-  padding:25px;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-  box-shadow:0 3px 15px rgba(0,0,0,.06);
+.about h2{
+    color:#f45100;
+    margin-bottom:12px;
 }
 
-.feature h2{
-  font-size:25px;
-  margin-bottom:12px;
+.about p{
+    color:#555;
+    line-height:1.8;
+    font-size:14px;
 }
 
-.feature p{
-  color:#666;
-  line-height:1.7;
+/* CONTACT */
+
+.contact{
+    margin-top:25px;
+    background:#111;
+    color:#fff;
+    border-radius:16px;
+    padding:28px;
+    text-align:center;
 }
 
-.feature-list{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10px;
+.contact h2{
+    margin-bottom:10px;
 }
 
-.feature-list div{
-  background:#f7f7f7;
-  padding:14px;
-  border-radius:8px;
-  font-weight:bold;
-  font-size:13px;
+.contact p{
+    color:#ccc;
+    font-size:14px;
+}
+
+.contact-btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#f45100;
+    padding:11px 20px;
+    border-radius:25px;
+    font-weight:bold;
 }
 
 /* FOOTER */
 
 footer{
-  background:#111;
-  color:#fff;
-  margin-top:40px;
-}
-
-.footer-inner{
-  max-width:1200px;
-  margin:auto;
-  padding:35px 18px;
-  display:grid;
-  grid-template-columns:2fr 1fr 1fr;
-  gap:30px;
+    margin-top:45px;
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:30px 15px;
 }
 
 .footer-logo{
-  font-size:23px;
-  font-weight:900;
-  margin-bottom:10px;
+    color:#f45100;
+    font-size:22px;
+    font-weight:900;
 }
 
-.footer-logo span{
-  color:#f45100;
+.footer-text{
+    margin-top:8px;
+    font-size:12px;
 }
 
-.footer p{
-  color:#aaa;
-  font-size:13px;
-  line-height:1.7;
+.social{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-top:18px;
 }
 
-.footer h3{
-  margin-bottom:13px;
+.social a{
+    width:42px;
+    height:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#222;
+    color:#fff;
+    font-size:19px;
 }
 
-.footer a{
-  display:block;
-  color:#aaa;
-  text-decoration:none;
-  margin-bottom:9px;
-  font-size:13px;
-}
-
-.footer a:hover{
-  color:#fff;
+.social a:hover{
+    background:#f45100;
 }
 
 .copyright{
-  border-top:1px solid #333;
-  text-align:center;
-  padding:17px;
-  color:#888;
-  font-size:12px;
+    margin-top:20px;
+    font-size:11px;
+    color:#777;
 }
 
 /* MOBILE */
 
 @media(max-width:850px){
 
-  .search{
-    width:220px;
-  }
+    .categories{
+        grid-template-columns:repeat(2,1fr);
+    }
 
-  .categories{
-    grid-template-columns:repeat(3,1fr);
-  }
+    .cards{
+        grid-template-columns:1fr;
+    }
 
-  .cards{
-    grid-template-columns:repeat(2,1fr);
-  }
+    .hero h1{
+        font-size:27px;
+    }
 
-  .feature{
-    grid-template-columns:1fr;
-  }
-
-  .footer-inner{
-    grid-template-columns:1fr 1fr;
-  }
 }
 
 @media(max-width:600px){
 
-  .header{
-    height:60px;
-  }
+    .top-header{
+        padding:11px 12px;
+    }
 
-  .logo{
-    font-size:20px;
-  }
+    .logo{
+        font-size:20px;
+    }
 
-  .search{
-    width:auto;
-    flex:1;
-    margin-left:12px;
-  }
+    .tagline{
+        display:none;
+    }
 
-  .search input{
-    height:38px;
-  }
+    .search input{
+        width:100px;
+    }
 
-  .nav-inner{
-    overflow-x:auto;
-    gap:20px;
-    white-space:nowrap;
-  }
+    nav a{
+        padding:11px 9px;
+        font-size:11px;
+    }
 
-  .hero{
-    margin-top:18px;
-  }
+    .hero{
+        margin:18px 12px;
+        padding:28px 15px;
+        border-radius:14px;
+    }
 
-  .hero-box{
-    padding:27px 22px;
-    min-height:300px;
-  }
+    .hero h1{
+        font-size:24px;
+    }
 
-  .hero h1{
-    font-size:30px;
-  }
+    .container{
+        padding:0 12px;
+    }
 
-  .hero p{
-    font-size:14px;
-  }
+    .categories{
+        gap:10px;
+    }
 
-  .categories{
-    grid-template-columns:repeat(2,1fr);
-  }
+    .category{
+        padding:17px 8px;
+    }
 
-  .cards{
-    grid-template-columns:1fr;
-  }
-
-  .section-head h2{
-    font-size:21px;
-  }
-
-  .footer-inner{
-    grid-template-columns:1fr;
-  }
+    .about{
+        padding:20px;
+    }
 
 }
+
 </style>
 </head>
 
@@ -551,137 +538,251 @@ footer{
 
 <!-- HEADER -->
 
-<header class="top-header">
+<header>
 
-<div class="header">
+<div class="top-header">
 
-<a href="index.html" class="logo">
-NISHU <span>EDITZ</span>
-</a>
+<div>
+<div class="logo">NISHU EDITZ</div>
+<div class="tagline">
+AI Photo • AI Video • CapCut • VN • Presets
+</div>
+</div>
+
+<div class="header-right">
 
 <div class="search">
 <input
+type="text"
 id="searchInput"
-type="search"
-placeholder="Search prompts, templates...">
+placeholder="Search...">
 
-<button onclick="searchSite()">🔍</button>
+<button onclick="searchSite()">
+🔍
+</button>
 </div>
 
 <button class="menu-btn" onclick="toggleMenu()">
 ⋮
 </button>
 
-<div class="menu" id="menu">
-<a href="index.html">🏠 Home</a>
-<a href="ai-photo.html">🖼️ AI Photo Prompts</a>
-<a href="ai-video.html">🎬 AI Video Prompts</a>
-<a href="capcut.html">🎨 CapCut Templates</a>
-<a href="vn.html">🎞️ VN Templates</a>
-<a href="#contact">📞 Contact Us</a>
-<a href="#about">ℹ️ About Us</a>
 </div>
+
+</div>
+
+<nav>
+<div class="nav-inner">
+
+<a href="index.html">HOME</a>
+
+<a href="ai-photo.html">
+AI PHOTO
+</a>
+
+<a href="ai-video.html">
+AI VIDEO
+</a>
+
+<a href="capcut.html">
+CAPCUT
+</a>
+
+<a href="vn.html">
+VN
+</a>
+
+<a href="#contact">
+CONTACT US
+</a>
+
+</div>
+</nav>
+
+<div class="dropdown" id="menu">
+
+<a href="index.html">
+🏠 Home
+</a>
+
+<a href="ai-photo.html">
+📸 AI Photo
+</a>
+
+<a href="ai-video.html">
+🎬 AI Video
+</a>
+
+<a href="capcut.html">
+✂️ CapCut Templates
+</a>
+
+<a href="vn.html">
+📱 VN Templates
+</a>
+
+<a href="#about">
+ℹ️ About
+</a>
+
+<a href="#contact">
+📩 Contact Us
+</a>
 
 </div>
 
 </header>
 
 
-<!-- NAVIGATION -->
-
-<nav class="nav">
-
-<div class="nav-inner">
-
-<a href="index.html">HOME</a>
-<a href="ai-photo.html">AI PHOTO</a>
-<a href="ai-video.html">AI VIDEO</a>
-<a href="capcut.html">CAPCUT</a>
-<a href="vn.html">VN</a>
-<a href="#contact">CONTACT US</a>
-
-</div>
-
-</nav>
-
-
 <!-- HERO -->
 
 <section class="hero">
-
-<div class="hero-box">
-
-<div class="hero-text">
 
 <span class="badge">
 🔥 TRENDING EDITING RESOURCES
 </span>
 
 <h1>
-AI Photo & Video Editing
+Nishu Editz
 </h1>
 
 <p>
-Latest AI photo prompts, cinematic video prompts,
-CapCut templates, VN templates and trending editing
-resources — all in one place.
+AI Photo Editing, AI Video Editing, CapCut Templates,
+VN Templates और Trending Editing Resources.
 </p>
 
 <div class="hero-buttons">
 
-<a href="ai-photo.html" class="btn btn-orange">
-Explore AI Prompts
+<a class="btn" href="ai-photo.html">
+📸 AI PHOTO
 </a>
 
-<a href="ai-video.html" class="btn btn-white">
-Trending AI Videos
+<a class="btn dark" href="ai-video.html">
+🎬 AI VIDEO
 </a>
 
-</div>
-
-</div>
+<a class="btn" href="capcut.html">
+✂️ CAPCUT
+</a>
 
 </div>
 
 </section>
 
 
-<main class="container">
+<!-- ADVERTISEMENT -->
+
+<div class="ad-box">
+
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-7340869141680293"
+data-ad-slot="0000000000"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+
+</div>
 
 
 <!-- CATEGORIES -->
 
-<section class="section">
+<section class="container">
 
-<div class="section-head">
-<h2>🔥 Explore Categories</h2>
+<div class="section-title">
+
+<h2>
+🔥 Editing Categories
+</h2>
+
+<p>
+Choose your favourite editing resource
+</p>
+
 </div>
 
 <div class="categories">
 
-<a href="ai-photo.html" class="category">
-<div class="category-icon">🖼️</div>
-<div class="category-name">AI Photo</div>
+<a class="category" href="ai-photo.html">
+
+<div class="icon">
+📸
+</div>
+
+<h3>
+AI Photo
+</h3>
+
+<p>
+Trending AI Photo Prompts
+</p>
+
 </a>
 
-<a href="ai-video.html" class="category">
-<div class="category-icon">🎬</div>
-<div class="category-name">AI Video</div>
+
+<a class="category" href="ai-video.html">
+
+<div class="icon">
+🎬
+</div>
+
+<h3>
+AI Video
+</h3>
+
+<p>
+AI Video Prompts & Ideas
+</p>
+
 </a>
 
-<a href="capcut.html" class="category">
-<div class="category-icon">🎨</div>
-<div class="category-name">CapCut</div>
+
+<a class="category" href="capcut.html">
+
+<div class="icon">
+✂️
+</div>
+
+<h3>
+CapCut
+</h3>
+
+<p>
+Trending Templates
+</p>
+
 </a>
 
-<a href="vn.html" class="category">
-<div class="category-icon">🎞️</div>
-<div class="category-name">VN Templates</div>
+
+<a class="category" href="vn.html">
+
+<div class="icon">
+📱
+</div>
+
+<h3>
+VN Templates
+</h3>
+
+<p>
+Trending VN Resources
+</p>
+
 </a>
 
-<a href="#contact" class="category">
-<div class="category-icon">📞</div>
-<div class="category-name">Contact Us</div>
+
+<a class="category" href="#contact">
+
+<div class="icon">
+📩
+</div>
+
+<h3>
+Contact Us
+</h3>
+
+<p>
+Get in touch
+</p>
+
 </a>
 
 </div>
@@ -691,15 +792,17 @@ Trending AI Videos
 
 <!-- LATEST -->
 
-<section class="section">
+<section class="container">
 
-<div class="section-head">
+<div class="section-title">
 
-<h2>🚀 Latest AI Prompts</h2>
+<h2>
+🚀 Latest Editing Resources
+</h2>
 
-<a href="ai-photo.html" class="view-all">
-View All →
-</a>
+<p>
+New prompts and templates from Nishu Editz
+</p>
 
 </div>
 
@@ -707,129 +810,87 @@ View All →
 <div class="cards">
 
 
-<!-- CARD 1 -->
-
 <div class="card">
 
-<img
-src="file_00000000f76482118441b4e23661214d.png"
-class="card-image"
-alt="AI Photo Prompt">
+<div class="card-top"></div>
 
 <div class="card-body">
 
-<span class="card-tag">
-AI PHOTO
-</span>
+<div class="card-icon">
+📸
+</div>
 
 <h3>
-Luxury Cinematic Portrait Prompt
+AI Photo Prompts
 </h3>
 
 <p>
-Create an ultra-realistic cinematic portrait
-with premium DSLR quality and natural skin details.
+Create cinematic and ultra-realistic AI photos using trending prompts.
 </p>
 
-<div class="card-buttons">
-
-<a href="ai-photo.html" class="view-btn">
-View Prompt
+<a class="card-btn"
+href="ai-photo.html">
+VIEW PROMPTS →
 </a>
 
-<button
-class="copy-btn"
-onclick="copyText(this)">
-📋 Copy
-</button>
-
 </div>
 
 </div>
-</div>
 
-
-<!-- CARD 2 -->
 
 <div class="card">
 
-<img
-src="file_00000000f76482118441b4e23661214d.png"
-class="card-image"
-alt="AI Video Prompt">
+<div class="card-top"></div>
 
 <div class="card-body">
 
-<span class="card-tag">
-AI VIDEO
-</span>
+<div class="card-icon">
+🎬
+</div>
 
 <h3>
-Cinematic Walking Video
+AI Video Prompts
 </h3>
 
 <p>
-Turn your photo into a smooth cinematic
-walking video with realistic camera movement.
+Explore cinematic AI video ideas and prompts for your next edit.
 </p>
 
-<div class="card-buttons">
-
-<a href="ai-video.html" class="view-btn">
-View Prompt
+<a class="card-btn"
+href="ai-video.html">
+VIEW AI VIDEO →
 </a>
 
-<button
-class="copy-btn"
-onclick="copyText(this)">
-📋 Copy
-</button>
-
 </div>
 
 </div>
-</div>
 
-
-<!-- CARD 3 -->
 
 <div class="card">
 
-<img
-src="file_00000000f76482118441b4e23661214d.png"
-class="card-image"
-alt="Trending Template">
+<div class="card-top"></div>
 
 <div class="card-body">
 
-<span class="card-tag">
-TRENDING
-</span>
+<div class="card-icon">
+✂️
+</div>
 
 <h3>
-Viral AI Editing Template
+CapCut Templates
 </h3>
 
 <p>
-Latest trending AI editing style for
-Instagram Reels and short videos.
+Find trending CapCut templates and start editing your videos quickly.
 </p>
 
-<div class="card-buttons">
-
-<a href="ai-video.html" class="view-btn">
-View Template
+<a class="card-btn"
+href="capcut.html">
+VIEW CAPCUT →
 </a>
 
-<button
-class="copy-btn"
-onclick="copyText(this)">
-📋 Copy
-</button>
-
 </div>
 
-</div>
 </div>
 
 
@@ -838,90 +899,109 @@ onclick="copyText(this)">
 </section>
 
 
-<!-- FEATURE -->
+<!-- SECOND AD -->
 
-<section class="feature">
+<div class="ad-box">
 
-<div id="about">
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-7340869141680293"
+data-ad-slot="0000000000"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section class="container" id="about">
+
+<div class="about">
 
 <h2>
-✨ Welcome to Nishu Editz
+About Nishu Editz
 </h2>
 
 <p>
-Nishu Editz is your place for trending AI photo
-prompts, AI video prompts, CapCut templates,
-VN templates and creative editing resources.
+Welcome to <b>Nishu Editz</b> — your place for AI Photo Editing,
+AI Video Editing, CapCut Templates, VN Templates and useful
+editing resources.
 </p>
 
-</div>
+<p style="margin-top:10px;">
 
-<div class="feature-list">
+यहाँ आपको नए AI prompts, cinematic photo ideas,
+video editing resources और trending templates मिलते रहेंगे।
 
-<div>⚡ Trending Prompts</div>
-<div>📋 One-Click Copy</div>
-<div>📱 Mobile Friendly</div>
-<div>🎬 Video Templates</div>
+</p>
 
 </div>
 
 </section>
 
 
-</main>
+<!-- CONTACT -->
+
+<section class="container" id="contact">
+
+<div class="contact">
+
+<h2>
+📩 Contact Us
+</h2>
+
+<p>
+For suggestions, collaboration or website-related queries,
+you can contact Nishu Editz.
+</p>
+
+<a class="contact-btn"
+href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
+target="_blank">
+📸 Contact on Instagram
+</a>
+
+</div>
+
+</section>
 
 
 <!-- FOOTER -->
 
-<footer id="contact">
-
-<div class="footer-inner">
-
-<div>
+<footer>
 
 <div class="footer-logo">
-NISHU <span>EDITZ</span>
+NISHU EDITZ
 </div>
 
-<p>
-AI Photo & Video Editing Resources,
-Trending Prompts and Templates.
-</p>
-
+<div class="footer-text">
+AI Photo • AI Video • CapCut • VN • Editing Resources
 </div>
 
 
-<div>
+<div class="social">
 
-<h3>Quick Links</h3>
-
-<a href="index.html">Home</a>
-<a href="ai-photo.html">AI Photo Prompts</a>
-<a href="ai-video.html">AI Video Prompts</a>
-<a href="capcut.html">CapCut Templates</a>
-
-</div>
-
-
-<div>
-
-<h3>Contact</h3>
-
-<a href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk">
-Instagram
+<a
+href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
+target="_blank"
+aria-label="Instagram">
+📸
 </a>
 
-<a href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv">
-YouTube
-</a>
 
-</div>
+<a
+href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv"
+target="_blank"
+aria-label="YouTube">
+▶️
+</a>
 
 </div>
 
 
 <div class="copyright">
-© 2026 Nishu Editz • All Rights Reserved
+© 2026 Nishu Editz. All Rights Reserved.
 </div>
 
 </footer>
@@ -929,15 +1009,12 @@ YouTube
 
 <script>
 
+/* MENU */
+
 function toggleMenu(){
 
-const menu=document.getElementById("menu");
-
-if(menu.style.display==="block"){
-menu.style.display="none";
-}else{
-menu.style.display="block";
-}
+    document.getElementById("menu")
+    .classList.toggle("show");
 
 }
 
@@ -946,49 +1023,78 @@ menu.style.display="block";
 
 function searchSite(){
 
-const q=document
-.getElementById("searchInput")
-.value
-.toLowerCase()
-.trim();
+    let value =
+    document.getElementById("searchInput")
+    .value
+    .toLowerCase()
+    .trim();
 
-if(q.includes("video")){
-window.location.href="ai-video.html";
+    if(value === ""){
+        return;
+    }
+
+    if(
+        value.includes("photo") ||
+        value.includes("ai photo") ||
+        value.includes("prompt")
+    ){
+
+        window.location.href =
+        "ai-photo.html";
+
+    }
+
+    else if(
+        value.includes("video") ||
+        value.includes("ai video")
+    ){
+
+        window.location.href =
+        "ai-video.html";
+
+    }
+
+    else if(
+        value.includes("capcut") ||
+        value.includes("template")
+    ){
+
+        window.location.href =
+        "capcut.html";
+
+    }
+
+    else if(
+        value.includes("vn")
+    ){
+
+        window.location.href =
+        "vn.html";
+
+    }
+
+    else{
+
+        alert(
+        "Search result nahi mila. AI Photo, AI Video, CapCut ya VN search karein."
+        );
+
+    }
+
 }
-else if(q.includes("photo")){
-window.location.href="ai-photo.html";
-}
-else if(q.includes("capcut")){
-window.location.href="capcut.html";
-}
-else if(q.includes("vn")){
-window.location.href="vn.html";
-}
-else{
-alert("Search result nahi mila.");
-}
-
-}
 
 
-/* COPY */
+/* ADSENSE */
 
-function copyText(button){
+(function(){
 
-const text=
-button.closest(".card")
-.querySelector("h3")
-.innerText;
+    try{
+        (adsbygoogle =
+        window.adsbygoogle || [])
+        .push({});
+    }catch(e){}
 
-navigator.clipboard.writeText(text);
-
-button.innerText="✅ Copied";
-
-setTimeout(function(){
-button.innerText="📋 Copy";
-},1500);
-
-}
+})();
 
 </script>
 
