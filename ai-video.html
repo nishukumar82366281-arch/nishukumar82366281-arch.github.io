@@ -1,148 +1,203 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Trending AI Video Prompts 2026 — Nishu Editz</title>
+<title>AI Video Prompts 2026 — Nishu Editz</title>
 
 <meta name="description"
-content="Latest Trending AI Video Editing Prompts 2026 by Nishu Editz. Copy AI video prompts and create cinematic videos.">
+content="Trending AI Video Editing Prompts 2026 by Nishu Editz. Copy cinematic AI video prompts and create realistic videos.">
 
 <style>
 
 *{
   box-sizing:border-box;
+  margin:0;
+  padding:0;
 }
 
 body{
-  margin:0;
-  font-family:Arial, sans-serif;
-  background:#f5f5f5;
-  color:#222;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f5f7fa;
+  color:#171717;
 }
 
-/* TOP HEADER */
+/* HEADER */
+
+.top-header{
+  background:#fff;
+  border-bottom:1px solid #e8e8e8;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
 
 .header{
-  background:white;
-  padding:22px 20px;
-  text-align:center;
+  max-width:1200px;
+  margin:auto;
+  min-height:68px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 18px;
 }
 
 .logo{
-  font-size:32px;
+  text-decoration:none;
+  font-size:25px;
   font-weight:900;
   color:#111;
+  white-space:nowrap;
 }
 
 .logo span{
-  background:#f44300;
-  color:white;
-  padding:3px 10px;
-  border-radius:3px;
+  background:#f45100;
+  color:#fff;
+  padding:5px 9px;
+  border-radius:5px;
 }
 
-/* ORANGE NAV */
+.search{
+  width:310px;
+  position:relative;
+}
+
+.search input{
+  width:100%;
+  height:42px;
+  border:1px solid #ddd;
+  border-radius:22px;
+  padding:0 45px 0 17px;
+  outline:none;
+  font-size:14px;
+  background:#f7f7f7;
+}
+
+.search button{
+  position:absolute;
+  right:5px;
+  top:4px;
+  width:34px;
+  height:34px;
+  border:0;
+  border-radius:50%;
+  background:#f45100;
+  color:white;
+  cursor:pointer;
+}
+
+.menu-btn{
+  border:0;
+  background:transparent;
+  font-size:28px;
+  cursor:pointer;
+  padding:5px 10px;
+}
+
+.menu{
+  display:none;
+  position:absolute;
+  right:18px;
+  top:60px;
+  width:220px;
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(0,0,0,.15);
+  overflow:hidden;
+}
+
+.menu a{
+  display:block;
+  padding:14px 18px;
+  text-decoration:none;
+  color:#222;
+  font-weight:600;
+}
+
+.menu a:hover{
+  background:#f45100;
+  color:#fff;
+}
+
+/* NAV */
 
 .nav{
-  background:#f45100;
-  height:58px;
+  background:#111;
+}
+
+.nav-inner{
+  max-width:1200px;
+  margin:auto;
   display:flex;
   align-items:center;
-  padding:0 25px;
   gap:28px;
-  color:white;
+  padding:13px 18px;
+  overflow-x:auto;
+  white-space:nowrap;
 }
 
 .nav a{
-  color:white;
+  color:#fff;
   text-decoration:none;
-  font-size:27px;
-  font-weight:bold;
+  font-size:14px;
+  font-weight:600;
 }
 
 /* MAIN */
 
 .container{
-  max-width:900px;
-  margin:35px auto;
-  padding:0 18px;
+  max-width:1000px;
+  margin:auto;
+  padding:30px 18px 60px;
 }
 
-/* MAIN TITLE */
-
-.main-title{
-  font-size:38px;
-  line-height:1.15;
-  margin-bottom:20px;
+.page-title{
+  font-size:36px;
+  margin-bottom:10px;
 }
 
-/* HERO IMAGE */
-
-.hero-image{
-  width:100%;
-  max-height:500px;
-  object-fit:cover;
-  border-radius:4px;
-}
-
-/* CATEGORY */
-
-.category{
-  display:inline-block;
-  background:#12a9df;
-  color:white;
-  padding:10px 18px;
-  margin:18px 5px 10px 0;
-  font-weight:bold;
-}
-
-/* INFO */
-
-.info{
-  color:#777;
-  font-size:16px;
-  margin:12px 0 30px;
-}
-
-/* SECTION */
-
-.section-title{
-  font-size:30px;
-  border-left:6px solid #f45100;
-  padding-left:12px;
-  margin:35px 0 20px;
+.page-description{
+  color:#666;
+  line-height:1.7;
+  margin-bottom:30px;
 }
 
 /* PROMPT CARD */
 
 .prompt-card{
-  background:white;
-  margin-bottom:35px;
-  border-radius:12px;
+  background:#fff;
+  border-radius:15px;
   overflow:hidden;
-  box-shadow:0 3px 15px rgba(0,0,0,.12);
+  margin-bottom:30px;
+  box-shadow:0 3px 16px rgba(0,0,0,.09);
 }
-
-/* PROMPT IMAGE */
 
 .prompt-image{
   width:100%;
-  display:block;
   max-height:500px;
   object-fit:cover;
+  display:block;
 }
 
-/* CARD CONTENT */
-
-.card-content{
+.card-body{
   padding:20px;
 }
 
+.card-tag{
+  display:inline-block;
+  background:#fff0e9;
+  color:#f45100;
+  padding:7px 11px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
 .card-title{
-  font-size:25px;
-  font-weight:800;
+  font-size:24px;
   margin-bottom:15px;
 }
 
@@ -152,91 +207,109 @@ body{
   position:relative;
   background:#f1f1f1;
   border-radius:10px;
-  padding:50px 18px 18px;
+  padding:52px 18px 18px;
 }
 
 .prompt-text{
   font-family:monospace;
   font-size:14px;
-  line-height:1.7;
+  line-height:1.8;
   white-space:pre-line;
-
-  max-height:180px;
-  overflow:hidden;
-
   color:#333;
-}
 
-/* COPY BUTTON */
+  max-height:190px;
+  overflow:hidden;
+}
 
 .copy-btn{
   position:absolute;
-  right:12px;
   top:12px;
+  right:12px;
 
   border:0;
   background:#5b4be7;
-  color:white;
+  color:#fff;
 
   padding:10px 15px;
   border-radius:8px;
 
-  font-size:14px;
+  font-size:13px;
   font-weight:bold;
-
   cursor:pointer;
 }
 
-/* FULL PROMPT */
-
 .full-btn{
   width:100%;
-  margin-top:15px;
+  margin-top:14px;
 
   border:0;
   background:#f45100;
-  color:white;
+  color:#fff;
 
   padding:13px;
-
   border-radius:8px;
 
   font-size:15px;
   font-weight:bold;
-
   cursor:pointer;
-}
-
-.full-btn:hover{
-  opacity:.9;
 }
 
 /* FOOTER */
 
 footer{
-  background:#222;
-  color:white;
+  background:#111;
+  color:#fff;
   text-align:center;
-  padding:25px;
-  margin-top:50px;
+  padding:25px 18px;
 }
+
+.social{
+  display:flex;
+  justify-content:center;
+  gap:14px;
+  margin:18px 0;
+}
+
+.social a{
+  text-decoration:none;
+  color:white;
+  padding:10px 16px;
+  border-radius:8px;
+  font-weight:bold;
+}
+
+.instagram{
+  background:#d62976;
+}
+
+.youtube{
+  background:#ff0000;
+}
+
+/* MOBILE */
 
 @media(max-width:600px){
 
+  .header{
+    min-height:60px;
+  }
+
   .logo{
-    font-size:26px;
+    font-size:19px;
   }
 
-  .container{
-    padding:0 12px;
+  .search{
+    flex:1;
+    width:auto;
+    margin-left:10px;
   }
 
-  .main-title{
+  .search input{
+    height:38px;
+  }
+
+  .page-title{
     font-size:28px;
-  }
-
-  .section-title{
-    font-size:24px;
   }
 
   .card-title{
@@ -254,20 +327,61 @@ footer{
 
 <body>
 
+
 <!-- HEADER -->
 
-<header class="header">
-  <div class="logo">
-    NISHU <span>EDITZ</span>
-  </div>
+<header class="top-header">
+
+<div class="header">
+
+<a href="index.html" class="logo">
+NISHU <span>EDITZ</span>
+</a>
+
+<div class="search">
+
+<input
+id="searchInput"
+type="search"
+placeholder="Search AI video prompts...">
+
+<button onclick="searchSite()">🔍</button>
+
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">
+⋮
+</button>
+
+<div class="menu" id="menu">
+
+<a href="index.html">🏠 Home</a>
+<a href="ai-photo.html">🖼️ AI Photo</a>
+<a href="ai-video.html">🎬 AI Video</a>
+<a href="capcut.html">🎨 CapCut</a>
+<a href="vn.html">🎞️ VN</a>
+
+</div>
+
+</div>
+
 </header>
+
 
 <!-- NAV -->
 
 <nav class="nav">
-  <a href="index.html">⌂</a>
-  <a href="index.html">☰</a>
-  <a href="index.html">HOME</a>
+
+<div class="nav-inner">
+
+<a href="index.html">HOME</a>
+<a href="ai-photo.html">AI PHOTO</a>
+<a href="ai-video.html">AI VIDEO</a>
+<a href="capcut.html">CAPCUT</a>
+<a href="vn.html">VN</a>
+
+</div>
+
 </nav>
 
 
@@ -275,33 +389,15 @@ footer{
 
 <main class="container">
 
-<h1 class="main-title">
-All Trending AI Video Editing Prompt 2026
+<h1 class="page-title">
+🔥 Trending AI Video Prompts
 </h1>
 
-
-<!-- HERO IMAGE -->
-
-<img
-src="file_00000000f76482118441b4e23661214d.png"
-alt="Trending AI Video Prompts"
-class="hero-image">
-
-
-<div>
-  <span class="category">AI VIDEO EDITING</span>
-  <span class="category">AI PHOTO EDITING</span>
-</div>
-
-
-<div class="info">
-📅 December 1, 2026 &nbsp;&nbsp; 👤 Nishu Editz
-</div>
-
-
-<h2 class="section-title">
-🔥 Trending AI Video Prompts
-</h2>
+<p class="page-description">
+Nishu Editz पर latest AI video editing prompts पाएँ।
+अपनी photo को cinematic video में बदलने के लिए prompt
+copy करें और AI video tools में इस्तेमाल करें।
+</p>
 
 
 <!-- PROMPT 1 -->
@@ -310,14 +406,18 @@ class="hero-image">
 
 <img
 src="file_00000000f76482118441b4e23661214d.png"
-alt="AI Video Prompt 1"
+alt="AI Cinematic Walking Video"
 class="prompt-image">
 
-<div class="card-content">
+<div class="card-body">
 
-<div class="card-title">
-AI Cinematic Walking Video Prompt
-</div>
+<span class="card-tag">
+🎬 TRENDING AI VIDEO
+</span>
+
+<h2 class="card-title">
+Cinematic Walking Video
+</h2>
 
 <div class="prompt-box">
 
@@ -329,18 +429,22 @@ onclick="copyPrompt(this)">
 <div class="prompt-text">
 Create an ultra-realistic cinematic video using the uploaded reference image as the primary identity reference.
 
-Preserve the person's original face, facial structure, hairstyle, skin tone, clothing and identity with maximum accuracy.
+Preserve the person's original face, facial structure, hairstyle, skin tone, clothing and overall identity with maximum accuracy.
 
-The subject slowly walks toward the camera with natural body movement and confident expression. Add realistic hair movement from a gentle breeze.
+The subject slowly walks toward the camera with natural body movement and a confident expression.
 
-Use cinematic camera movement, shallow depth of field, realistic lighting, natural skin texture and professional DSLR quality.
+Add realistic hair and clothing movement caused by a gentle natural breeze.
 
-Smooth slow-motion movement, realistic shadows, detailed environment, cinematic color grading and premium AI video quality.
+Use smooth cinematic camera movement, shallow depth of field, realistic lighting, natural shadows and professional DSLR-style quality.
+
+Create realistic body movement and natural walking physics.
+
+Add cinematic color grading, detailed environment and premium movie-style atmosphere.
 
 Duration: 5-8 seconds.
 Vertical 9:16 composition.
 
-Negative prompt: face change, identity change, distorted hands, extra fingers, blurry face, duplicate body, unnatural movement, cartoon effect, watermark, text.
+Negative prompt: face change, identity change, distorted hands, extra fingers, blurry face, duplicate body, unnatural movement, flickering, cartoon effect, watermark, text.
 </div>
 
 </div>
@@ -351,6 +455,7 @@ onclick="togglePrompt(this)">
 </button>
 
 </div>
+
 </div>
 
 
@@ -360,14 +465,18 @@ onclick="togglePrompt(this)">
 
 <img
 src="file_00000000f76482118441b4e23661214d.png"
-alt="AI Cinematic Video Prompt"
+alt="AI Camera Movement Video"
 class="prompt-image">
 
-<div class="card-content">
+<div class="card-body">
 
-<div class="card-title">
-🔥 Trending Cinematic AI Video
-</div>
+<span class="card-tag">
+⚡ CINEMATIC CAMERA
+</span>
+
+<h2 class="card-title">
+Cinematic Camera Zoom-Out
+</h2>
 
 <div class="prompt-box">
 
@@ -379,21 +488,24 @@ onclick="copyPrompt(this)">
 <div class="prompt-text">
 Create a highly realistic cinematic video from the uploaded reference photo.
 
-Keep the person's face and identity exactly the same as the reference.
+Keep the person's face, identity, hairstyle and clothing exactly the same as the reference.
 
-The camera begins with a close-up portrait and slowly moves backward while revealing the full environment.
+Begin with a close-up portrait focused sharply on the person's eyes and face.
 
-Add realistic natural wind, subtle clothing movement and cinematic depth of field.
+Slowly move the camera backward while revealing the complete environment around the subject.
 
-Professional movie-style lighting, realistic shadows, detailed textures, smooth camera motion and premium color grading.
+Add subtle natural breathing, blinking and realistic head movement.
 
-Make the movement natural and physically realistic.
+Create gentle wind movement in the hair and clothing.
 
-Vertical 9:16 cinematic composition.
+Use professional movie-style lighting, realistic shadows, shallow depth of field, smooth camera motion and premium cinematic color grading.
+
+Make every movement physically realistic and smooth.
 
 Duration: 5-8 seconds.
+Vertical 9:16 composition.
 
-Negative prompt: distorted face, face morphing, extra limbs, unnatural hands, blurry details, flickering, cartoon style, duplicate person, watermark, text.
+Negative prompt: face morphing, identity change, distorted face, extra limbs, extra fingers, unnatural hands, blurry details, flickering, duplicate person, cartoon style, watermark, text.
 </div>
 
 </div>
@@ -404,6 +516,7 @@ onclick="togglePrompt(this)">
 </button>
 
 </div>
+
 </div>
 
 
@@ -413,14 +526,18 @@ onclick="togglePrompt(this)">
 
 <img
 src="file_00000000f76482118441b4e23661214d.png"
-alt="AI Viral Video Prompt"
+alt="AI Photo To Video"
 class="prompt-image">
 
-<div class="card-content">
+<div class="card-body">
 
-<div class="card-title">
-⚡ Viral AI Photo to Video Prompt
-</div>
+<span class="card-tag">
+🔥 VIRAL PHOTO TO VIDEO
+</span>
+
+<h2 class="card-title">
+Viral Photo to Video Animation
+</h2>
 
 <div class="prompt-box">
 
@@ -432,21 +549,22 @@ onclick="copyPrompt(this)">
 <div class="prompt-text">
 Transform the uploaded photo into an ultra-realistic cinematic video.
 
-Preserve the original person's face, hairstyle, clothing, body proportions and identity.
+Preserve the original person's face, hairstyle, clothing, body proportions and identity exactly as shown in the reference image.
 
-Create subtle natural movement including blinking, breathing, realistic head movement and gentle camera motion.
+Create subtle natural movements including blinking, breathing, realistic head movement and gentle body movement.
 
-Use professional cinematic lighting, realistic skin texture, natural shadows and shallow depth of field.
+Add a slow cinematic camera movement around the subject while maintaining sharp facial focus.
 
-The camera slowly moves around the subject while maintaining sharp facial focus.
+Use realistic lighting, natural skin texture, realistic shadows, cinematic depth of field and professional movie-style color grading.
 
-Ultra-realistic DSLR quality, cinematic color grading, smooth motion and realistic physics.
+Add realistic environmental movement such as gentle wind affecting hair and clothing.
 
-Vertical 9:16 format.
+Smooth motion, realistic physics, high-detail textures and premium AI video quality.
 
 Duration: 5-8 seconds.
+Vertical 9:16 format.
 
-Negative prompt: face change, identity change, blurry face, deformed body, extra fingers, unnatural movement, flickering, cartoon effect, watermark, text.
+Negative prompt: face change, identity change, blurry face, deformed body, extra fingers, unnatural movement, flickering, face morphing, cartoon effect, duplicate person, watermark, text.
 </div>
 
 </div>
@@ -457,6 +575,66 @@ onclick="togglePrompt(this)">
 </button>
 
 </div>
+
+</div>
+
+
+<!-- PROMPT 4 -->
+
+<div class="prompt-card">
+
+<img
+src="file_00000000f76482118441b4e23661214d.png"
+alt="AI Slow Motion Video"
+class="prompt-image">
+
+<div class="card-body">
+
+<span class="card-tag">
+🎥 SLOW MOTION
+</span>
+
+<h2 class="card-title">
+Cinematic Slow Motion Portrait
+</h2>
+
+<div class="prompt-box">
+
+<button class="copy-btn"
+onclick="copyPrompt(this)">
+📋 Copy Prompt
+</button>
+
+<div class="prompt-text">
+Turn the uploaded reference image into a premium cinematic slow-motion video.
+
+Preserve the person's exact face, identity, hairstyle, skin tone and clothing.
+
+The subject remains naturally confident while the camera slowly moves closer to the face.
+
+Add realistic blinking, subtle breathing and gentle hair movement.
+
+Create a soft cinematic breeze that naturally moves the clothing and hair.
+
+Use dramatic professional lighting, realistic shadows, shallow depth of field and ultra-realistic skin texture.
+
+Smooth slow-motion movement, realistic physics, cinematic camera stabilization and premium movie-style color grading.
+
+Duration: 5-8 seconds.
+Vertical 9:16 composition.
+
+Negative prompt: face distortion, identity change, blurry face, extra fingers, deformed hands, unnatural body movement, flickering, cartoon effect, duplicate body, watermark, text.
+</div>
+
+</div>
+
+<button class="full-btn"
+onclick="togglePrompt(this)">
+👁️ View Full Prompt
+</button>
+
+</div>
+
 </div>
 
 
@@ -467,33 +645,73 @@ onclick="togglePrompt(this)">
 
 <footer>
 
+<div>
 © 2026 Nishu Editz • All Rights Reserved
+</div>
+
+<div class="social">
+
+<a
+class="instagram"
+href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
+target="_blank">
+📸 Instagram
+</a>
+
+<a
+class="youtube"
+href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv"
+target="_blank">
+▶️ YouTube
+</a>
+
+</div>
 
 </footer>
 
 
 <script>
 
+/* THREE DOT MENU */
+
+function toggleMenu(){
+
+const menu=document.getElementById("menu");
+
+if(menu.style.display==="block"){
+
+menu.style.display="none";
+
+}else{
+
+menu.style.display="block";
+
+}
+
+}
+
+
 /* COPY PROMPT */
 
 function copyPrompt(button){
 
-  const text =
-    button.parentElement
-    .querySelector(".prompt-text")
-    .innerText;
+const text =
+button.parentElement
+.querySelector(".prompt-text")
+.innerText;
 
-  navigator.clipboard.writeText(text);
+navigator.clipboard.writeText(text);
 
-  const oldText = button.innerText;
+const oldText=button.innerText;
 
-  button.innerText = "✅ Copied!";
+button.innerText="✅ Copied!";
 
-  setTimeout(function(){
+setTimeout(function(){
 
-    button.innerText = oldText;
+button.innerText=oldText;
 
-  },1500);
+},1500);
+
 }
 
 
@@ -501,27 +719,62 @@ function copyPrompt(button){
 
 function togglePrompt(button){
 
-  const card =
-    button.closest(".prompt-card");
+const card=button.closest(".prompt-card");
 
-  const text =
-    card.querySelector(".prompt-text");
+const text=card.querySelector(".prompt-text");
 
-  if(text.style.maxHeight === "none"){
+if(text.style.maxHeight==="none"){
 
-    text.style.maxHeight = "180px";
+text.style.maxHeight="190px";
 
-    button.innerText =
-      "👁️ View Full Prompt";
+button.innerText="👁️ View Full Prompt";
 
-  }else{
+}else{
 
-    text.style.maxHeight = "none";
+text.style.maxHeight="none";
 
-    button.innerText =
-      "🔽 Hide Prompt";
+button.innerText="🔽 Hide Prompt";
 
-  }
+}
+
+}
+
+
+/* SEARCH */
+
+function searchSite(){
+
+const q=document
+.getElementById("searchInput")
+.value
+.toLowerCase()
+.trim();
+
+if(q.includes("photo") || q.includes("prompt")){
+
+window.location.href="ai-photo.html";
+
+}
+else if(q.includes("capcut")){
+
+window.location.href="capcut.html";
+
+}
+else if(q.includes("vn")){
+
+window.location.href="vn.html";
+
+}
+else if(q.includes("video")){
+
+window.location.href="ai-video.html";
+
+}
+else{
+
+alert("Search result nahi mila.");
+
+}
 
 }
 
