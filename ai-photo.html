@@ -23,7 +23,6 @@ body{
 }
 
 /* HEADER */
-
 .top-header{
   background:#fff;
   border-bottom:1px solid #e8e8e8;
@@ -120,7 +119,6 @@ body{
 }
 
 /* NAV */
-
 .nav{
   background:#111;
 }
@@ -144,7 +142,6 @@ body{
 }
 
 /* MAIN */
-
 .container{
   max-width:1000px;
   margin:auto;
@@ -163,7 +160,6 @@ body{
 }
 
 /* PROMPT CARD */
-
 .prompt-card{
   background:#fff;
   border-radius:15px;
@@ -200,7 +196,6 @@ body{
 }
 
 /* PROMPT BOX */
-
 .prompt-box{
   position:relative;
   background:#f1f1f1;
@@ -214,7 +209,6 @@ body{
   line-height:1.8;
   white-space:pre-line;
   color:#333;
-
   max-height:190px;
   overflow:hidden;
 }
@@ -223,14 +217,11 @@ body{
   position:absolute;
   top:12px;
   right:12px;
-
   border:0;
   background:#5b4be7;
   color:#fff;
-
   padding:10px 15px;
   border-radius:8px;
-
   font-size:13px;
   font-weight:bold;
   cursor:pointer;
@@ -239,21 +230,17 @@ body{
 .full-btn{
   width:100%;
   margin-top:14px;
-
   border:0;
   background:#f45100;
   color:#fff;
-
   padding:13px;
   border-radius:8px;
-
   font-size:15px;
   font-weight:bold;
   cursor:pointer;
 }
 
 /* FOOTER */
-
 footer{
   background:#111;
   color:#fff;
@@ -285,7 +272,6 @@ footer{
 }
 
 /* MOBILE */
-
 @media(max-width:600px){
 
   .header{
@@ -395,20 +381,34 @@ Nishu Editz पर latest AI photo editing prompts पाएँ।
 cinematic AI images बनाएँ।
 </p>
 
-<!-- 4 CINEMATIC PHOTO PROMPTS -->
 
-<!-- PROMPT 1 - SUNSET CAR -->
+<!-- PROMPT 1 -->
+
 <div class="prompt-card">
 
-  <img src="file_0000000002a481fa806929f5ba3cedd4.png"
-       alt="Sunset Luxury Car Cinematic"
-       class="prompt-image">
+<img
+src="file_0000000002a481fa806929f5ba3cedd4.png"
+alt="Sunset Luxury Car Cinematic"
+class="prompt-image">
 
-  <div class="prompt-content">
+<div class="card-body">
 
-    <h2>🚙 Sunset Luxury Car Cinematic</h2>
+<span class="card-tag">
+🚙 CINEMATIC CAR
+</span>
 
-    <div class="prompt-text">
+<h2 class="card-title">
+Sunset Luxury Car Cinematic
+</h2>
+
+<div class="prompt-box">
+
+<button class="copy-btn"
+onclick="copyPrompt(this)">
+📋 Copy Prompt
+</button>
+
+<div class="prompt-text">
 Create an ultra-realistic cinematic portrait using the uploaded reference photo as the primary identity reference.
 
 Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
@@ -420,134 +420,8 @@ Professional DSLR photography, ultra-realistic 8K quality, sharp facial details,
 Vertical 4:5 composition.
 
 Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
 </div>
 
-
-<!-- PROMPT 2 - WHITE LION -->
-<div class="prompt-card">
-
-  <img src="file_000000001ecc81fa8000fdeb123ae4a1.png"
-       alt="White Lion Luxury Cinematic"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>🦁 White Lion Luxury Cinematic</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic cinematic luxury portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Show the subject sitting confidently beside a majestic white lion wearing a premium white luxury suit, black sunglasses, and a thick golden chain. The lion's large white paw rests naturally on the subject's shoulder.
-
-The subject wears a stylish light pink shirt, black trousers, white sneakers, premium wristwatch, and sunglasses. Create a luxurious palace-style background with warm golden lighting, elegant architecture, greenery, realistic shadows, and cinematic depth.
-
-Ultra-realistic 8K DSLR photography, detailed lion fur, natural skin texture, sharp facial details, realistic clothing, premium cinematic color grading, shallow depth of field.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no deformed lion, no distorted hands, no extra fingers, no extra people, no blurry face, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
-</div>
-
-
-<!-- PROMPT 3 - ROYAL LION -->
-<div class="prompt-card">
-
-  <img src="file_000000009a248212b56daef9c04bb178.png"
-       alt="Royal Lion Cinematic"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>👑 Royal Lion Cinematic</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic royal cinematic portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Place the subject confidently on an elegant black and gold royal throne. A majestic white lion wearing dark sunglasses and a thick golden chain stands behind the subject like a powerful guardian.
-
-The subject wears a premium black outfit with stylish accessories and white sneakers. Add luxurious golden pillars, warm palace lighting, soft greenery, realistic shadows, dramatic cinematic atmosphere, and shallow depth of field.
-
-Professional cinema-camera photography, ultra-realistic 8K quality, sharp facial details, realistic skin pores, detailed lion fur, premium golden cinematic color grading, high-end luxury editorial photography.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no distorted face, no deformed lion, no extra people, no distorted hands, no extra fingers, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
-</div>
-
-
-<!-- PROMPT 4 - RAIN SUV -->
-<div class="prompt-card">
-
-  <img src="file_000000003fc88211916bb43333a01b7b.png"
-       alt="Rain Cinematic SUV"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>🌧️ Rain Cinematic SUV Portrait</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic cinematic rainy portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Place the subject confidently beside a black SUV during heavy cinematic rain. The vehicle's headlights glow through the rain, with realistic water droplets covering the vehicle and clothing.
-
-The subject wears a stylish black shirt, black cargo trousers, white sneakers, sunglasses, and a premium wristwatch. Wet hair, realistic wet clothing, reflections on the road, dramatic blue-green lighting, soft background blur, and atmospheric rain create a powerful cinematic look.
-
-Ultra-realistic 8K DSLR photography, sharp facial details, realistic skin texture, detailed rain droplets, cinematic depth of field, premium movie-style color grading.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no unrealistic rain, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
 </div>
 
 <button class="full-btn"
@@ -556,41 +430,36 @@ onclick="togglePrompt(this)">
 </button>
 
 </div>
-
 </div>
 
 
-<!-- <!-- CINEMATIC PHOTO 1 -->
+<!-- PROMPT 2 -->
+
 <div class="prompt-card">
-  <div class="prompt-content">
-    <h2>🚙 Sunset Luxury Car Cinematic</h2>
 
-    <div class="prompt-text">
-Create an ultra-realistic cinematic portrait using the uploaded reference photo as the primary identity reference.
+<img
+src="file_000000001ecc81fa8000fdeb123ae4a1.png"
+alt="White Lion Luxury Cinematic"
+class="prompt-image">
 
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
+<div class="card-body">
 
-Place the subject confidently beside a premium black luxury SUV during golden sunset. Warm orange sunlight, glowing headlights, realistic reflections, softly blurred background, cinematic atmosphere, natural shadows, detailed clothing and realistic skin texture.
+<span class="card-tag">
+🦁 CINEMATIC LION
+</span>
 
-Professional DSLR photography, ultra-realistic 8K quality, sharp facial details, realistic hair, cinematic depth of field, premium golden color grading, high-end editorial photography.
+<h2 class="card-title">
+White Lion Luxury Cinematic
+</h2>
 
-Vertical 4:5 composition.
+<div class="prompt-box">
 
-Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
+<button class="copy-btn"
+onclick="copyPrompt(this)">
+📋 Copy Prompt
+</button>
 
-    <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">👁️ View Full Prompt</button>
-  </div>
-</div>
-
-
-<!-- CINEMATIC PHOTO 2 -->
-<div class="prompt-card">
-  <div class="prompt-content">
-    <h2>🦁 White Lion Luxury Cinematic</h2>
-
-    <div class="prompt-text">
+<div class="prompt-text">
 Create an ultra-realistic cinematic luxury portrait using the uploaded reference photo as the primary identity reference.
 
 Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
@@ -604,20 +473,46 @@ Ultra-realistic 8K DSLR photography, detailed lion fur, natural skin texture, sh
 Vertical 4:5 composition.
 
 Negative prompt: No face change, no identity change, no deformed lion, no distorted hands, no extra fingers, no extra people, no blurry face, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
+</div>
 
-    <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">👁️ View Full Prompt</button>
-  </div>
+</div>
+
+<button class="full-btn"
+onclick="togglePrompt(this)">
+👁️ View Full Prompt
+</button>
+
+</div>
 </div>
 
 
-<!-- CINEMATIC PHOTO 3 -->
-<div class="prompt-card">
-  <div class="prompt-content">
-    <h2>👑 Royal Lion Cinematic</h2>
+<!-- PROMPT 3 -->
 
-    <div class="prompt-text">
+<div class="prompt-card">
+
+<img
+src="file_000000009a248212b56daef9c04bb178.png"
+alt="Royal Lion Cinematic"
+class="prompt-image">
+
+<div class="card-body">
+
+<span class="card-tag">
+👑 ROYAL CINEMATIC
+</span>
+
+<h2 class="card-title">
+Royal Lion Cinematic
+</h2>
+
+<div class="prompt-box">
+
+<button class="copy-btn"
+onclick="copyPrompt(this)">
+📋 Copy Prompt
+</button>
+
+<div class="prompt-text">
 Create an ultra-realistic royal cinematic portrait using the uploaded reference photo as the primary identity reference.
 
 Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
@@ -631,20 +526,46 @@ Professional cinema-camera photography, ultra-realistic 8K quality, sharp facial
 Vertical 4:5 composition.
 
 Negative prompt: No face change, no identity change, no distorted face, no deformed lion, no extra people, no distorted hands, no extra fingers, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
+</div>
 
-    <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">👁️ View Full Prompt</button>
-  </div>
+</div>
+
+<button class="full-btn"
+onclick="togglePrompt(this)">
+👁️ View Full Prompt
+</button>
+
+</div>
 </div>
 
 
-<!-- CINEMATIC PHOTO 4 -->
-<div class="prompt-card">
-  <div class="prompt-content">
-    <h2>🌧️ Rain Cinematic SUV Portrait</h2>
+<!-- PROMPT 4 -->
 
-    <div class="prompt-text">
+<div class="prompt-card">
+
+<img
+src="file_000000003fc88211916bb43333a01b7b.png"
+alt="Rain Cinematic SUV"
+class="prompt-image">
+
+<div class="card-body">
+
+<span class="card-tag">
+🌧️ RAIN CINEMATIC
+</span>
+
+<h2 class="card-title">
+Rain Cinematic SUV Portrait
+</h2>
+
+<div class="prompt-box">
+
+<button class="copy-btn"
+onclick="copyPrompt(this)">
+📋 Copy Prompt
+</button>
+
+<div class="prompt-text">
 Create an ultra-realistic cinematic rainy portrait using the uploaded reference photo as the primary identity reference.
 
 Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
@@ -658,18 +579,26 @@ Ultra-realistic 8K DSLR photography, sharp facial details, realistic skin textur
 Vertical 4:5 composition.
 
 Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no unrealistic rain, no plastic skin, no watermark, no text.
-    </div>
+</div>
 
-    <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">👁️ View Full Prompt</button>
-  </div>
-</div> -->
+</div>
+
+<button class="full-btn"
+onclick="togglePrompt(this)">
+👁️ View Full Prompt
+</button>
+
+</div>
+</div>
+
+
+<!-- PROMPT 5 -->
 
 <div class="prompt-card">
 
 <img
 src="file_00000000f76482118441b4e23661214d.png"
-alt="Cinematic AI Photo Prompt"
+alt="Ultra Realistic Cinematic Portrait"
 class="prompt-image">
 
 <div class="card-body">
@@ -715,218 +644,7 @@ onclick="togglePrompt(this)">
 </button>
 
 </div>
-
 </div>
-
-
-<!-- <!-- 4 CINEMATIC PHOTO PROMPTS -->
-
-<!-- PROMPT 1 - SUNSET CAR -->
-<div class="prompt-card">
-
-  <img src="file_0000000002a481fa806929f5ba3cedd4.png"
-       alt="Sunset Luxury Car Cinematic"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>🚙 Sunset Luxury Car Cinematic</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic cinematic portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Place the subject confidently beside a premium black luxury SUV during golden sunset. Warm orange sunlight, glowing headlights, realistic reflections, softly blurred background, cinematic atmosphere, natural shadows, detailed clothing and realistic skin texture.
-
-Professional DSLR photography, ultra-realistic 8K quality, sharp facial details, realistic hair, cinematic depth of field, premium golden color grading, high-end editorial photography.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
-</div>
-
-
-<!-- PROMPT 2 - WHITE LION -->
-<div class="prompt-card">
-
-  <img src="file_000000001ecc81fa8000fdeb123ae4a1.png"
-       alt="White Lion Luxury Cinematic"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>🦁 White Lion Luxury Cinematic</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic cinematic luxury portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Show the subject sitting confidently beside a majestic white lion wearing a premium white luxury suit, black sunglasses, and a thick golden chain. The lion's large white paw rests naturally on the subject's shoulder.
-
-The subject wears a stylish light pink shirt, black trousers, white sneakers, premium wristwatch, and sunglasses. Create a luxurious palace-style background with warm golden lighting, elegant architecture, greenery, realistic shadows, and cinematic depth.
-
-Ultra-realistic 8K DSLR photography, detailed lion fur, natural skin texture, sharp facial details, realistic clothing, premium cinematic color grading, shallow depth of field.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no deformed lion, no distorted hands, no extra fingers, no extra people, no blurry face, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
-</div>
-
-
-<!-- PROMPT 3 - ROYAL LION -->
-<div class="prompt-card">
-
-  <img src="file_000000009a248212b56daef9c04bb178.png"
-       alt="Royal Lion Cinematic"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>👑 Royal Lion Cinematic</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic royal cinematic portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Place the subject confidently on an elegant black and gold royal throne. A majestic white lion wearing dark sunglasses and a thick golden chain stands behind the subject like a powerful guardian.
-
-The subject wears a premium black outfit with stylish accessories and white sneakers. Add luxurious golden pillars, warm palace lighting, soft greenery, realistic shadows, dramatic cinematic atmosphere, and shallow depth of field.
-
-Professional cinema-camera photography, ultra-realistic 8K quality, sharp facial details, realistic skin pores, detailed lion fur, premium golden cinematic color grading, high-end luxury editorial photography.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no distorted face, no deformed lion, no extra people, no distorted hands, no extra fingers, no cartoon effect, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
-</div>
-
-
-<!-- PROMPT 4 - RAIN SUV -->
-<div class="prompt-card">
-
-  <img src="file_000000003fc88211916bb43333a01b7b.png"
-       alt="Rain Cinematic SUV"
-       class="prompt-image">
-
-  <div class="prompt-content">
-
-    <h2>🌧️ Rain Cinematic SUV Portrait</h2>
-
-    <div class="prompt-text">
-Create an ultra-realistic cinematic rainy portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Place the subject confidently beside a black SUV during heavy cinematic rain. The vehicle's headlights glow through the rain, with realistic water droplets covering the vehicle and clothing.
-
-The subject wears a stylish black shirt, black cargo trousers, white sneakers, sunglasses, and a premium wristwatch. Wet hair, realistic wet clothing, reflections on the road, dramatic blue-green lighting, soft background blur, and atmospheric rain create a powerful cinematic look.
-
-Ultra-realistic 8K DSLR photography, sharp facial details, realistic skin texture, detailed rain droplets, cinematic depth of field, premium movie-style color grading.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no unrealistic rain, no plastic skin, no watermark, no text.
-    </div>
-
-    <button class="copy-btn" onclick="copyPrompt(this)">
-      📋 Copy Prompt
-    </button>
-
-    <button class="full-prompt-btn" onclick="togglePrompt(this)">
-      👁️ View Full Prompt
-    </button>
-
-  </div>
-</div> -->
-
-<div class="prompt-card">
-
-<img
-src="file_00000000f76482118441b4e23661214d.png"
-alt="Instagram AI Photo Prompt"
-class="prompt-image">
-
-<div class="card-body">
-
-<span class="card-tag">
-📸 VIRAL STYLE
-</span>
-
-<h2 class="card-title">
-Instagram Viral AI Portrait
-</h2>
-
-<div class="prompt-box">
-
-<button class="copy-btn"
-onclick="copyPrompt(this)">
-📋 Copy Prompt
-</button>
-
-<div class="prompt-text">
-Create a highly realistic Instagram viral portrait from the uploaded reference photo.
-
-Keep the person's face and identity exactly the same as the reference image.
-
-Use premium cinematic lighting, realistic skin texture, detailed hair, sharp facial features and natural proportions.
-
-Create a stylish modern environment with realistic depth of field and professional photography.
-
-Add subtle dramatic lighting and cinematic color grading while keeping the person's original appearance unchanged.
-
-Ultra-realistic DSLR photography, high detail, natural shadows and premium editorial portrait quality.
-
-Vertical 4:5 composition.
-
-Negative prompt: face morphing, identity change, blurry face, deformed body, extra fingers, distorted hands, unnatural skin, cartoon style, duplicate person, watermark, text.
-</div>
-
-</div>
-
-<button class="full-btn"
-onclick="togglePrompt(this)">
-👁️ View Full Prompt
-</button>
-
-</div>
-
-</div>
-
 
 </main>
 
@@ -942,17 +660,17 @@ onclick="togglePrompt(this)">
 <div class="social">
 
 <a
-class="instagram"
 href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
-target="_blank">
-📸 Instagram
+target="_blank"
+class="instagram">
+Instagram
 </a>
 
 <a
-class="youtube"
 href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv"
-target="_blank">
-▶️ YouTube
+target="_blank"
+class="youtube">
+YouTube
 </a>
 
 </div>
@@ -977,7 +695,7 @@ menu.style.display="block";
 
 function copyPrompt(button){
 
-const text =
+const text=
 button.parentElement
 .querySelector(".prompt-text")
 .innerText;
@@ -989,9 +707,7 @@ const oldText=button.innerText;
 button.innerText="✅ Copied!";
 
 setTimeout(function(){
-
 button.innerText=oldText;
-
 },1500);
 
 }
@@ -1001,7 +717,8 @@ function togglePrompt(button){
 
 const card=button.closest(".prompt-card");
 
-const text=card.querySelector(".prompt-text");
+const text=
+card.querySelector(".prompt-text");
 
 if(text.style.maxHeight==="none"){
 
@@ -1022,37 +739,31 @@ button.innerText="🔽 Hide Prompt";
 
 function searchSite(){
 
-const q=document
-.getElementById("searchInput")
+const query=
+document.getElementById("searchInput")
 .value
 .toLowerCase()
 .trim();
 
-if(q.includes("video")){
-
-window.location.href="ai-video.html";
-
+if(query===""){
+return;
 }
-else if(q.includes("capcut")){
 
-window.location.href="capcut.html";
+const cards=
+document.querySelectorAll(".prompt-card");
 
+cards.forEach(function(card){
+
+const content=
+card.innerText.toLowerCase();
+
+if(content.includes(query)){
+card.style.display="block";
+}else{
+card.style.display="none";
 }
-else if(q.includes("vn")){
 
-window.location.href="vn.html";
-
-}
-else if(q.includes("photo") || q.includes("prompt")){
-
-window.location.href="ai-photo.html";
-
-}
-else{
-
-alert("Search result nahi mila.");
-
-}
+});
 
 }
 
