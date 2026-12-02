@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -10,301 +11,362 @@
 content="Trending AI Photo Editing Prompts 2026 by Nishu Editz. Copy cinematic AI photo prompts and create stunning images.">
 
 <style>
+
 *{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
+box-sizing:border-box;
+margin:0;
+padding:0;
 }
 
 body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:#f5f7fa;
-  color:#171717;
+font-family:Arial,Helvetica,sans-serif;
+background:#f5f5f5;
+color:#222;
+}
+
+a{
+text-decoration:none;
+color:inherit;
 }
 
 /* HEADER */
-.top-header{
-  background:#fff;
-  border-bottom:1px solid #e8e8e8;
-  position:sticky;
-  top:0;
-  z-index:1000;
+
+header{
+background:#fff;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
 }
 
-.header{
-  max-width:1200px;
-  margin:auto;
-  min-height:68px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 18px;
+.top-header{
+max-width:1200px;
+margin:auto;
+padding:14px 18px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
 }
 
 .logo{
-  text-decoration:none;
-  font-size:25px;
-  font-weight:900;
-  color:#111;
-  white-space:nowrap;
+font-size:25px;
+font-weight:900;
+color:#f45100;
+letter-spacing:1px;
 }
 
-.logo span{
-  background:#f45100;
-  color:#fff;
-  padding:5px 9px;
-  border-radius:5px;
+.tagline{
+font-size:11px;
+color:#777;
+margin-top:3px;
+}
+
+.header-right{
+display:flex;
+align-items:center;
+gap:8px;
 }
 
 .search{
-  width:310px;
-  position:relative;
+display:flex;
+border:1px solid #ddd;
+border-radius:30px;
+overflow:hidden;
+background:#fff;
 }
 
 .search input{
-  width:100%;
-  height:42px;
-  border:1px solid #ddd;
-  border-radius:22px;
-  padding:0 45px 0 17px;
-  outline:none;
-  font-size:14px;
-  background:#f7f7f7;
+width:150px;
+padding:9px 12px;
+border:0;
+outline:0;
+font-size:13px;
 }
 
 .search button{
-  position:absolute;
-  right:5px;
-  top:4px;
-  width:34px;
-  height:34px;
-  border:0;
-  border-radius:50%;
-  background:#f45100;
-  color:white;
-  cursor:pointer;
+border:0;
+background:#f45100;
+color:#fff;
+padding:0 14px;
+cursor:pointer;
+font-weight:bold;
 }
 
 .menu-btn{
-  border:0;
-  background:transparent;
-  font-size:28px;
-  cursor:pointer;
-  padding:5px 10px;
-}
-
-.menu{
-  display:none;
-  position:absolute;
-  right:18px;
-  top:60px;
-  width:220px;
-  background:#fff;
-  border-radius:12px;
-  box-shadow:0 8px 30px rgba(0,0,0,.15);
-  overflow:hidden;
-}
-
-.menu a{
-  display:block;
-  padding:14px 18px;
-  text-decoration:none;
-  color:#222;
-  font-weight:600;
-}
-
-.menu a:hover{
-  background:#f45100;
-  color:#fff;
+width:42px;
+height:42px;
+border:0;
+background:#111;
+color:#fff;
+border-radius:50%;
+font-size:22px;
+cursor:pointer;
 }
 
 /* NAV */
-.nav{
-  background:#111;
+
+nav{
+background:#111;
 }
 
 .nav-inner{
-  max-width:1200px;
-  margin:auto;
-  display:flex;
-  align-items:center;
-  gap:28px;
-  padding:13px 18px;
-  overflow-x:auto;
-  white-space:nowrap;
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
 }
 
-.nav a{
-  color:#fff;
-  text-decoration:none;
-  font-size:14px;
-  font-weight:600;
+nav a{
+color:#fff;
+padding:13px 17px;
+font-size:14px;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#f45100;
+}
+
+/* MENU */
+
+.dropdown{
+display:none;
+position:absolute;
+right:18px;
+top:70px;
+width:210px;
+background:#fff;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,.2);
+overflow:hidden;
+z-index:2000;
+}
+
+.dropdown.show{
+display:block;
+}
+
+.dropdown a{
+display:block;
+padding:13px 16px;
+color:#222;
+border-bottom:1px solid #eee;
+}
+
+.dropdown a:hover{
+background:#f45100;
+color:#fff;
 }
 
 /* MAIN */
+
 .container{
-  max-width:1000px;
-  margin:auto;
-  padding:30px 18px 60px;
+max-width:1200px;
+margin:30px auto;
+padding:0 18px;
 }
 
 .page-title{
-  font-size:36px;
-  margin-bottom:10px;
+text-align:center;
+margin:30px 0;
 }
 
-.page-description{
-  color:#666;
-  line-height:1.7;
-  margin-bottom:30px;
+.page-title h1{
+font-size:30px;
 }
 
-/* PROMPT CARD */
-.prompt-card{
-  background:#fff;
-  border-radius:15px;
-  overflow:hidden;
-  margin-bottom:30px;
-  box-shadow:0 3px 16px rgba(0,0,0,.09);
+.page-title p{
+margin-top:8px;
+color:#777;
+font-size:14px;
 }
 
-.prompt-image{
-  width:100%;
-  max-height:500px;
-  object-fit:cover;
-  display:block;
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
 }
 
-.card-body{
-  padding:20px;
+.card{
+background:#fff;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 4px 18px rgba(0,0,0,.09);
 }
 
-.card-tag{
-  display:inline-block;
-  background:#fff0e9;
-  color:#f45100;
-  padding:7px 11px;
-  border-radius:20px;
-  font-size:11px;
-  font-weight:bold;
-  margin-bottom:10px;
+.template-image{
+width:100%;
+display:block;
+max-height:650px;
+object-fit:cover;
 }
 
-.card-title{
-  font-size:24px;
-  margin-bottom:15px;
+.card-content{
+padding:20px;
 }
 
-/* PROMPT BOX */
+.tag{
+display:inline-block;
+background:#fff0e8;
+color:#f45100;
+font-size:11px;
+font-weight:bold;
+padding:7px 11px;
+border-radius:20px;
+margin-bottom:10px;
+}
+
+.card h2{
+font-size:20px;
+margin-bottom:8px;
+}
+
+.card-info{
+font-size:12px;
+color:#777;
+margin-bottom:15px;
+line-height:1.7;
+}
+
+/* PROMPT */
+
 .prompt-box{
-  position:relative;
-  background:#f1f1f1;
-  border-radius:10px;
-  padding:52px 18px 18px;
-}
-
-.prompt-text{
-  font-family:monospace;
-  font-size:14px;
-  line-height:1.8;
-  white-space:pre-line;
-  color:#333;
-  max-height:190px;
-  overflow:hidden;
+background:#111;
+color:#fff;
+border-radius:12px;
+padding:16px;
 }
 
 .copy-btn{
-  position:absolute;
-  top:12px;
-  right:12px;
-  border:0;
-  background:#5b4be7;
-  color:#fff;
-  padding:10px 15px;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:bold;
-  cursor:pointer;
+width:100%;
+border:0;
+background:#f45100;
+color:#fff;
+padding:11px;
+border-radius:22px;
+font-weight:bold;
+cursor:pointer;
+margin-bottom:12px;
+}
+
+.copy-btn:hover{
+background:#d84300;
+}
+
+.prompt-text{
+font-size:12px;
+line-height:1.7;
+white-space:pre-line;
+max-height:210px;
+overflow:hidden;
 }
 
 .full-btn{
-  width:100%;
-  margin-top:14px;
-  border:0;
-  background:#f45100;
-  color:#fff;
-  padding:13px;
-  border-radius:8px;
-  font-size:15px;
-  font-weight:bold;
-  cursor:pointer;
+display:block;
+text-align:center;
+margin-top:12px;
+background:#f1f1f1;
+color:#111;
+padding:10px;
+border-radius:20px;
+font-size:12px;
+font-weight:bold;
+cursor:pointer;
 }
 
 /* FOOTER */
+
 footer{
-  background:#111;
-  color:#fff;
-  text-align:center;
-  padding:25px 18px;
+margin-top:50px;
+background:#111;
+color:#aaa;
+text-align:center;
+padding:30px 15px;
+}
+
+.footer-logo{
+color:#f45100;
+font-size:22px;
+font-weight:900;
+}
+
+.footer-text{
+margin-top:8px;
+font-size:12px;
 }
 
 .social{
-  display:flex;
-  justify-content:center;
-  gap:14px;
-  margin:18px 0;
+display:flex;
+justify-content:center;
+gap:12px;
+margin-top:18px;
 }
 
 .social a{
-  text-decoration:none;
-  color:white;
-  padding:10px 16px;
-  border-radius:8px;
-  font-weight:bold;
+width:42px;
+height:42px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+background:#222;
+color:#fff;
+font-size:19px;
 }
 
-.instagram{
-  background:#d62976;
+.social a:hover{
+background:#f45100;
 }
 
-.youtube{
-  background:#ff0000;
+.copyright{
+margin-top:18px;
+font-size:11px;
+color:#777;
 }
 
 /* MOBILE */
-@media(max-width:600px){
 
-  .header{
-    min-height:60px;
-  }
+@media(max-width:700px){
 
-  .logo{
-    font-size:19px;
-  }
+.top-header{
+padding:11px 12px;
+}
 
-  .search{
-    flex:1;
-    width:auto;
-    margin-left:10px;
-  }
+.logo{
+font-size:20px;
+}
 
-  .search input{
-    height:38px;
-  }
+.tagline{
+display:none;
+}
 
-  .page-title{
-    font-size:28px;
-  }
+.search input{
+width:100px;
+}
 
-  .card-title{
-    font-size:21px;
-  }
+nav a{
+padding:11px 9px;
+font-size:11px;
+}
 
-  .prompt-text{
-    font-size:13px;
-  }
+.container{
+padding:0 12px;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.page-title h1{
+font-size:25px;
+}
 
 }
+
 </style>
 </head>
 
@@ -312,338 +374,292 @@ footer{
 
 <!-- HEADER -->
 
-<header class="top-header">
+<header>
 
-<div class="header">
+<div class="top-header">
 
-<a href="index.html" class="logo">
-NISHU <span>EDITZ</span>
-</a>
+<div>
+
+<div class="logo">
+NISHU EDITZ
+</div>
+
+<div class="tagline">
+AI Photo • AI Video • CapCut • VN • Presets
+</div>
+
+</div>
+
+<div class="header-right">
 
 <div class="search">
 
 <input
 id="searchInput"
-type="search"
-placeholder="Search AI photo prompts...">
+type="text"
+placeholder="Search...">
 
-<button onclick="searchSite()">🔍</button>
+<button onclick="searchSite()">
+🔍
+</button>
 
 </div>
 
-<button class="menu-btn" onclick="toggleMenu()">
+<button
+class="menu-btn"
+onclick="toggleMenu()">
 ⋮
 </button>
 
-<div class="menu" id="menu">
-
-<a href="index.html">🏠 Home</a>
-<a href="ai-photo.html">🖼️ AI Photo</a>
-<a href="ai-video.html">🎬 AI Video</a>
-<a href="capcut.html">🎨 CapCut</a>
-<a href="vn.html">🎞️ VN</a>
-
 </div>
 
 </div>
 
-</header>
 
+<!-- NAVIGATION -->
 
-<!-- NAV -->
-
-<nav class="nav">
+<nav>
 
 <div class="nav-inner">
 
-<a href="index.html">HOME</a>
-<a href="ai-photo.html">AI PHOTO</a>
-<a href="ai-video.html">AI VIDEO</a>
-<a href="capcut.html">CAPCUT</a>
-<a href="vn.html">VN</a>
+<a href="index.html">
+HOME
+</a>
+
+<a href="ai-photo.html">
+AI PHOTO
+</a>
+
+<a href="ai-video.html">
+AI VIDEO
+</a>
+
+<a href="capcut.html">
+CAPCUT
+</a>
+
+<a href="vn.html">
+VN
+</a>
+
+<a href="index.html#contact">
+CONTACT US
+</a>
 
 </div>
 
 </nav>
 
 
+<!-- THREE DOT MENU -->
+
+<div class="dropdown" id="menu">
+
+<a href="index.html">
+🏠 Home
+</a>
+
+<a href="ai-photo.html">
+📸 AI Photo
+</a>
+
+<a href="ai-video.html">
+🎬 AI Video
+</a>
+
+<a href="capcut.html">
+✂️ CapCut Templates
+</a>
+
+<a href="vn.html">
+📱 VN Templates
+</a>
+
+<a href="index.html#about">
+ℹ️ About
+</a>
+
+<a href="index.html#contact">
+📩 Contact Us
+</a>
+
+</div>
+
+</header>
+
+
 <!-- MAIN -->
 
 <main class="container">
 
-<h1 class="page-title">
-🔥 Trending AI Photo Prompts
+<div class="page-title">
+
+<h1>
+🔥 AI Photo Prompts
 </h1>
 
-<p class="page-description">
-Nishu Editz पर latest AI photo editing prompts पाएँ।
-अपनी reference photo के साथ prompt copy करें और
-cinematic AI images बनाएँ।
+<p>
+Trending cinematic AI photo prompts by Nishu Editz
 </p>
 
+</div>
 
-<!-- PROMPT 1 -->
 
-<div class="prompt-card">
+<div class="cards">
+
+
+<!-- ========================= -->
+<!-- SUNSET BOY -->
+<!-- ========================= -->
+
+<div class="card">
 
 <img
-src="file_0000000002a481fa806929f5ba3cedd4.png"
-alt="Sunset Luxury Car Cinematic"
-class="prompt-image">
+src="8e52b40f8ff051931c81144f9eb79642.jpg"
+alt="Sunset Boy Cinematic AI Photo"
+class="template-image">
 
-<div class="card-body">
+<div class="card-content">
 
-<span class="card-tag">
-🚙 CINEMATIC CAR
+<span class="tag">
+📸 AI PHOTO PROMPT
 </span>
 
-<h2 class="card-title">
-Sunset Luxury Car Cinematic
+<h2>
+Sunset Boy Cinematic
 </h2>
+
+<div class="card-info">
+🌅 Golden Hour • 🎬 Cinematic • 📱 9:16
+</div>
+
 
 <div class="prompt-box">
 
-<button class="copy-btn"
+<button
+class="copy-btn"
 onclick="copyPrompt(this)">
 📋 Copy Prompt
 </button>
 
+
 <div class="prompt-text">
+
 Create an ultra-realistic cinematic portrait using the uploaded reference photo as the primary identity reference.
 
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
+Create a dramatic vertical 9:16 sunset composition featuring a young boy standing confidently on a rustic wooden platform above a beautiful city-and-mountain landscape at golden hour.
 
-Place the subject confidently beside a premium black luxury SUV during golden sunset. Warm orange sunlight, glowing headlights, realistic reflections, softly blurred background, cinematic atmosphere, natural shadows, detailed clothing and realistic skin texture.
+The boy wears a stylish black short-sleeve polo T-shirt with the word “REALITY” printed across the chest, black cargo pants, and premium black sneakers with white soles and subtle neon-green accents. He wears large black stylish sunglasses.
 
-Professional DSLR photography, ultra-realistic 8K quality, sharp facial details, realistic hair, cinematic depth of field, premium golden color grading, high-end editorial photography.
+Keep his original face, facial structure, eyes, nose, lips, hairstyle, skin tone, age, and identity exactly unchanged.
 
-Vertical 4:5 composition.
+Create a large artistic double-exposure style portrait of the same boy in the background, showing his face in close-up from a slightly side-facing angle. The large portrait should blend naturally into the dramatic golden-orange clouds and sunset sky behind him.
 
-Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no plastic skin, no watermark, no text.
+The smaller full-body boy stands in the foreground with a confident natural pose. Add warm golden sunlight, glowing clouds, realistic atmospheric depth, soft cinematic highlights, detailed skin and hair texture, natural shadows, premium color grading, and a high-end photography look.
+
+The background should contain a breathtaking orange sunset, distant mountains, glowing city skyline, layered clouds, and reflective warm sunlight.
+
+Ultra-realistic photography, cinematic composition, HDR, sharp details, realistic proportions, professional DSLR quality, dramatic golden-hour lighting, depth of field, natural skin texture, 8K UHD.
+
+Vertical 9:16 composition.
+
+Negative prompt: distorted face, changed identity, extra fingers, extra limbs, deformed hands, duplicate body, blurry face, cartoon, anime, plastic skin, low quality, watermark, text distortion, unnatural anatomy.
+
 </div>
 
 </div>
 
-<button class="full-btn"
-onclick="togglePrompt(this)">
+
+<a
+class="full-btn"
+onclick="showPrompt(this)">
+
 👁️ View Full Prompt
-</button>
+
+</a>
 
 </div>
+
 </div>
 
 
-<!-- PROMPT 2 -->
+<!-- ========================= -->
+<!-- WATER GIRL -->
+<!-- ========================= -->
 
-<div class="prompt-card">
+<div class="card">
 
 <img
-src="file_000000001ecc81fa8000fdeb123ae4a1.png"
-alt="White Lion Luxury Cinematic"
-class="prompt-image">
+src="a5446e6b20f6170049c66f44d42ba074.jpg"
+alt="Water Splash Girl Cinematic AI Photo"
+class="template-image">
 
-<div class="card-body">
+<div class="card-content">
 
-<span class="card-tag">
-🦁 CINEMATIC LION
+<span class="tag">
+📸 AI PHOTO PROMPT
 </span>
 
-<h2 class="card-title">
-White Lion Luxury Cinematic
+<h2>
+Water Splash Girl Cinematic
 </h2>
+
+<div class="card-info">
+💧 Water Effect • 🎬 Cinematic • 📱 9:16
+</div>
+
 
 <div class="prompt-box">
 
-<button class="copy-btn"
+<button
+class="copy-btn"
 onclick="copyPrompt(this)">
 📋 Copy Prompt
 </button>
 
-<div class="prompt-text">
-Create an ultra-realistic cinematic luxury portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Show the subject sitting confidently beside a majestic white lion wearing a premium white luxury suit, black sunglasses, and a thick golden chain. The lion's large white paw rests naturally on the subject's shoulder.
-
-The subject wears a stylish light pink shirt, black trousers, white sneakers, premium wristwatch, and sunglasses. Create a luxurious palace-style background with warm golden lighting, elegant architecture, greenery, realistic shadows, and cinematic depth.
-
-Ultra-realistic 8K DSLR photography, detailed lion fur, natural skin texture, sharp facial details, realistic clothing, premium cinematic color grading, shallow depth of field.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no deformed lion, no distorted hands, no extra fingers, no extra people, no blurry face, no cartoon effect, no plastic skin, no watermark, no text.
-</div>
-
-</div>
-
-<button class="full-btn"
-onclick="togglePrompt(this)">
-👁️ View Full Prompt
-</button>
-
-</div>
-</div>
-
-
-<!-- PROMPT 3 -->
-
-<div class="prompt-card">
-
-<img
-src="file_000000009a248212b56daef9c04bb178.png"
-alt="Royal Lion Cinematic"
-class="prompt-image">
-
-<div class="card-body">
-
-<span class="card-tag">
-👑 ROYAL CINEMATIC
-</span>
-
-<h2 class="card-title">
-Royal Lion Cinematic
-</h2>
-
-<div class="prompt-box">
-
-<button class="copy-btn"
-onclick="copyPrompt(this)">
-📋 Copy Prompt
-</button>
 
 <div class="prompt-text">
-Create an ultra-realistic royal cinematic portrait using the uploaded reference photo as the primary identity reference.
 
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
+Create an ultra-realistic cinematic portrait using the uploaded reference photo as the primary identity reference.
 
-Place the subject confidently on an elegant black and gold royal throne. A majestic white lion wearing dark sunglasses and a thick golden chain stands behind the subject like a powerful guardian.
+Create a dramatic vertical 9:16 fashion portrait featuring a young Indian woman standing confidently in the center of a dark, luxurious studio environment surrounded by flowing crystal-clear water.
 
-The subject wears a premium black outfit with stylish accessories and white sneakers. Add luxurious golden pillars, warm palace lighting, soft greenery, realistic shadows, dramatic cinematic atmosphere, and shallow depth of field.
+Preserve the woman's original face, facial structure, eyes, nose, lips, hairstyle, hair texture, skin tone, age, expression, and identity exactly unchanged.
 
-Professional cinema-camera photography, ultra-realistic 8K quality, sharp facial details, realistic skin pores, detailed lion fur, premium golden cinematic color grading, high-end luxury editorial photography.
+She wears a stylish open blue oversized shirt over a clean white fitted top, paired with black cargo pants and premium white sneakers. Add a simple elegant wristwatch and minimal accessories.
 
-Vertical 4:5 composition.
+Create a spectacular transparent water-ribbon effect wrapping dynamically around her body from the background to the foreground. The water should look physically realistic, with individual droplets, splashes, reflections, refraction, bubbles, and crystal-clear liquid details.
 
-Negative prompt: No face change, no identity change, no distorted face, no deformed lion, no extra people, no distorted hands, no extra fingers, no cartoon effect, no plastic skin, no watermark, no text.
+Add two large artistic close-up portraits of the same woman in the background: one on the left with a soft natural smile and lowered gaze, and another on the right wearing black sunglasses with a confident expression.
+
+Keep both background portraits clearly recognizable as the same person.
+
+Use a deep dark blue-black background with mist, atmospheric smoke, dramatic studio lighting, cool highlights, realistic reflections on the wet floor, and cinematic depth.
+
+Ultra-realistic photography, premium fashion editorial style, cinematic lighting, HDR, extremely detailed skin and hair, realistic water physics, sharp focus, professional DSLR photography, high dynamic range, 8K UHD, luxury poster composition.
+
+Vertical 9:16 composition.
+
+Negative prompt: changed face, different identity, distorted facial features, extra people, extra fingers, extra limbs, malformed hands, duplicated body, unrealistic water, blurry details, cartoon, anime, plastic skin, low quality, watermark, text distortion.
+
 </div>
 
 </div>
 
-<button class="full-btn"
-onclick="togglePrompt(this)">
+
+<a
+class="full-btn"
+onclick="showPrompt(this)">
+
 👁️ View Full Prompt
-</button>
 
-</div>
-</div>
+</a>
 
-
-<!-- PROMPT 4 -->
-
-<div class="prompt-card">
-
-<img
-src="file_000000003fc88211916bb43333a01b7b.png"
-alt="Rain Cinematic SUV"
-class="prompt-image">
-
-<div class="card-body">
-
-<span class="card-tag">
-🌧️ RAIN CINEMATIC
-</span>
-
-<h2 class="card-title">
-Rain Cinematic SUV Portrait
-</h2>
-
-<div class="prompt-box">
-
-<button class="copy-btn"
-onclick="copyPrompt(this)">
-📋 Copy Prompt
-</button>
-
-<div class="prompt-text">
-Create an ultra-realistic cinematic rainy portrait using the uploaded reference photo as the primary identity reference.
-
-Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, skin tone, age, expression, and identity with maximum accuracy.
-
-Place the subject confidently beside a black SUV during heavy cinematic rain. The vehicle's headlights glow through the rain, with realistic water droplets covering the vehicle and clothing.
-
-The subject wears a stylish black shirt, black cargo trousers, white sneakers, sunglasses, and a premium wristwatch. Wet hair, realistic wet clothing, reflections on the road, dramatic blue-green lighting, soft background blur, and atmospheric rain create a powerful cinematic look.
-
-Ultra-realistic 8K DSLR photography, sharp facial details, realistic skin texture, detailed rain droplets, cinematic depth of field, premium movie-style color grading.
-
-Vertical 4:5 composition.
-
-Negative prompt: No face change, no identity change, no distorted hands, no extra fingers, no blurry face, no extra people, no cartoon effect, no unrealistic rain, no plastic skin, no watermark, no text.
 </div>
 
 </div>
 
-<button class="full-btn"
-onclick="togglePrompt(this)">
-👁️ View Full Prompt
-</button>
 
-</div>
-</div>
-
-
-<!-- PROMPT 5 -->
-
-<div class="prompt-card">
-
-<img
-src="file_00000000f76482118441b4e23661214d.png"
-alt="Ultra Realistic Cinematic Portrait"
-class="prompt-image">
-
-<div class="card-body">
-
-<span class="card-tag">
-⚡ CINEMATIC
-</span>
-
-<h2 class="card-title">
-Ultra Realistic Cinematic Portrait
-</h2>
-
-<div class="prompt-box">
-
-<button class="copy-btn"
-onclick="copyPrompt(this)">
-📋 Copy Prompt
-</button>
-
-<div class="prompt-text">
-Create an ultra-realistic cinematic portrait using the uploaded reference photo.
-
-Preserve the person's original face, facial structure, hairstyle, skin tone, expression, clothing and identity with maximum accuracy.
-
-Create a premium DSLR-style portrait with natural skin texture, realistic hair details, sharp eyes and realistic facial proportions.
-
-Use professional cinematic lighting, soft natural shadows, shallow depth of field and a beautifully blurred background.
-
-Add realistic environmental details and premium movie-style color grading.
-
-The final image should look like a professional high-end camera photograph.
-
-Vertical 4:5 composition.
-
-Negative prompt: face change, identity change, distorted face, blurry eyes, extra fingers, distorted hands, duplicate person, cartoon effect, plastic skin, watermark, text.
-</div>
-
-</div>
-
-<button class="full-btn"
-onclick="togglePrompt(this)">
-👁️ View Full Prompt
-</button>
-
-</div>
 </div>
 
 </main>
@@ -653,26 +669,34 @@ onclick="togglePrompt(this)">
 
 <footer>
 
-<div>
-© 2026 Nishu Editz • All Rights Reserved
+<div class="footer-logo">
+NISHU EDITZ
 </div>
+
+<div class="footer-text">
+AI Photo • AI Video • CapCut • VN • Editing Resources
+</div>
+
 
 <div class="social">
 
 <a
 href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
-target="_blank"
-class="instagram">
-Instagram
+target="_blank">
+📸
 </a>
 
 <a
 href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv"
-target="_blank"
-class="youtube">
-YouTube
+target="_blank">
+▶️
 </a>
 
+</div>
+
+
+<div class="copyright">
+© 2026 Nishu Editz. All Rights Reserved.
 </div>
 
 </footer>
@@ -680,90 +704,139 @@ YouTube
 
 <script>
 
+/* MENU */
+
 function toggleMenu(){
 
-const menu=document.getElementById("menu");
-
-if(menu.style.display==="block"){
-menu.style.display="none";
-}else{
-menu.style.display="block";
-}
+document
+.getElementById("menu")
+.classList.toggle("show");
 
 }
 
+
+/* COPY PROMPT */
 
 function copyPrompt(button){
 
-const text=
+let prompt =
 button.parentElement
 .querySelector(".prompt-text")
 .innerText;
 
-navigator.clipboard.writeText(text);
+navigator.clipboard.writeText(prompt)
+.then(function(){
 
-const oldText=button.innerText;
-
-button.innerText="✅ Copied!";
+button.innerText =
+"✅ Prompt Copied!";
 
 setTimeout(function(){
-button.innerText=oldText;
-},1500);
+
+button.innerText =
+"📋 Copy Prompt";
+
+},2000);
+
+})
+.catch(function(){
+
+alert("Prompt copy nahi hua.");
+
+});
 
 }
 
 
-function togglePrompt(button){
+/* VIEW FULL PROMPT */
 
-const card=button.closest(".prompt-card");
+function showPrompt(button){
 
-const text=
-card.querySelector(".prompt-text");
+let promptBox =
+button.previousElementSibling;
 
-if(text.style.maxHeight==="none"){
+let text =
+promptBox.querySelector(".prompt-text");
 
-text.style.maxHeight="190px";
+if(text.style.maxHeight === "none"){
 
-button.innerText="👁️ View Full Prompt";
+text.style.maxHeight =
+"210px";
+
+button.innerText =
+"👁️ View Full Prompt";
 
 }else{
 
-text.style.maxHeight="none";
+text.style.maxHeight =
+"none";
 
-button.innerText="🔽 Hide Prompt";
+button.innerText =
+"🔽 Hide Prompt";
 
 }
 
 }
 
+
+/* SEARCH */
 
 function searchSite(){
 
-const query=
+let value =
 document.getElementById("searchInput")
 .value
 .toLowerCase()
 .trim();
 
-if(query===""){
+if(value === ""){
 return;
 }
 
-const cards=
-document.querySelectorAll(".prompt-card");
+if(
+value.includes("photo") ||
+value.includes("prompt")
+){
 
-cards.forEach(function(card){
+window.location.href =
+"ai-photo.html";
 
-const content=
-card.innerText.toLowerCase();
-
-if(content.includes(query)){
-card.style.display="block";
-}else{
-card.style.display="none";
 }
 
-});
+else if(
+value.includes("video")
+){
+
+window.location.href =
+"ai-video.html";
+
+}
+
+else if(
+value.includes("capcut") ||
+value.includes("template")
+){
+
+window.location.href =
+"capcut.html";
+
+}
+
+else if(
+value.includes("vn")
+){
+
+window.location.href =
+"vn.html";
+
+}
+
+else{
+
+alert(
+"Search result nahi mila. AI Photo, AI Video, CapCut ya VN search karein."
+);
+
+}
 
 }
 
