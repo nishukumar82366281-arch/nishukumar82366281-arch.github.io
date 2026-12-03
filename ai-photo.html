@@ -1,243 +1,256 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>AI Photo Prompts — Nishu Editz</title>
+<title>AI Photo Prompts 2026 — Nishu Editz</title>
 
 <meta name="description"
 content="Trending AI Photo Editing Prompts by Nishu Editz. Copy cinematic AI photo prompts and create stunning images.">
 
 <style>
+
 *{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
+box-sizing:border-box;
+margin:0;
+padding:0;
 }
 
 body{
-  font-family:Arial, sans-serif;
-  background:#f5f5f5;
-  color:#111;
+font-family:Arial,sans-serif;
+background:#f5f5f5;
+color:#111;
 }
 
 header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:white;
-  padding:15px 20px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  box-shadow:0 2px 10px rgba(0,0,0,.12);
+position:sticky;
+top:0;
+z-index:1000;
+background:white;
+padding:15px 20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+box-shadow:0 2px 10px rgba(0,0,0,.12);
 }
 
 .logo{
-  font-size:24px;
-  font-weight:900;
-  color:#f45100;
+font-size:24px;
+font-weight:900;
+color:#f45100;
 }
 
 .search{
-  display:flex;
-  gap:5px;
+display:flex;
+gap:5px;
 }
 
 .search input{
-  width:180px;
-  padding:9px 12px;
-  border:1px solid #ddd;
-  border-radius:8px;
-  outline:none;
+width:180px;
+padding:9px 12px;
+border:1px solid #ddd;
+border-radius:8px;
+outline:none;
 }
 
 .search button{
-  border:0;
-  background:#f45100;
-  color:white;
-  padding:9px 13px;
-  border-radius:8px;
+border:0;
+background:#f45100;
+color:white;
+padding:9px 13px;
+border-radius:8px;
+cursor:pointer;
 }
 
 .menu{
-  font-size:25px;
-  cursor:pointer;
+font-size:25px;
+cursor:pointer;
 }
 
 nav{
-  background:#111;
-  padding:12px;
-  text-align:center;
+background:#111;
+padding:12px;
+text-align:center;
 }
 
 nav a{
-  color:white;
-  text-decoration:none;
-  margin:0 10px;
-  font-size:14px;
-  font-weight:bold;
+color:white;
+text-decoration:none;
+margin:0 10px;
+font-size:14px;
+font-weight:bold;
 }
 
 nav a:hover{
-  color:#ff6a00;
+color:#ff6a00;
 }
 
 .container{
-  max-width:900px;
-  margin:auto;
-  padding:25px 15px;
+max-width:900px;
+margin:auto;
+padding:25px 15px;
 }
 
 .page-title{
-  text-align:center;
-  margin-bottom:25px;
+text-align:center;
+margin-bottom:25px;
 }
 
 .page-title h1{
-  font-size:30px;
+font-size:30px;
 }
 
 .page-title p{
-  color:#666;
-  margin-top:8px;
+color:#666;
+margin-top:8px;
 }
 
 .card{
-  background:white;
-  border-radius:16px;
-  margin-bottom:30px;
-  overflow:hidden;
-  box-shadow:0 5px 20px rgba(0,0,0,.12);
+background:white;
+border-radius:16px;
+margin-bottom:30px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.12);
 }
 
 .template-image{
-  width:100%;
-  display:block;
-  max-height:700px;
-  object-fit:cover;
+width:100%;
+display:block;
+max-height:850px;
+object-fit:cover;
 }
 
 .content{
-  padding:20px;
+padding:20px;
 }
 
 .tag{
-  display:inline-block;
-  background:#fff1e8;
-  color:#f45100;
-  padding:6px 12px;
-  border-radius:20px;
-  font-size:12px;
-  font-weight:bold;
-  margin-bottom:10px;
+display:inline-block;
+background:#fff1e8;
+color:#f45100;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:bold;
+margin-bottom:10px;
 }
 
 .title{
-  font-size:22px;
-  font-weight:800;
-  margin-bottom:8px;
+font-size:22px;
+font-weight:800;
+margin-bottom:8px;
 }
 
 .info{
-  color:#666;
-  font-size:14px;
-  margin-bottom:15px;
+color:#666;
+font-size:14px;
+margin-bottom:15px;
 }
 
-/* PROMPT */
 .prompt-box{
-  background:#111;
-  color:white;
-  border-radius:12px;
-  padding:18px;
-  margin-top:15px;
+background:#111;
+color:white;
+border-radius:12px;
+padding:18px;
+margin-top:15px;
 }
 
 .prompt-label{
-  color:#ff6a00;
-  font-weight:bold;
-  font-size:14px;
-  margin-bottom:10px;
+color:#ff6a00;
+font-weight:bold;
+font-size:14px;
+margin-bottom:10px;
 }
 
 .prompt-text{
-  font-size:14px;
-  line-height:1.7;
-  white-space:pre-wrap;
-  color:#eee;
+font-size:14px;
+line-height:1.7;
+white-space:pre-wrap;
+color:#eee;
 }
 
 .copy-btn{
-  width:100%;
-  margin-top:15px;
-  padding:12px;
-  border:0;
-  border-radius:8px;
-  background:#f45100;
-  color:white;
-  font-size:15px;
-  font-weight:bold;
-  cursor:pointer;
+width:100%;
+margin-top:15px;
+padding:12px;
+border:0;
+border-radius:8px;
+background:#f45100;
+color:white;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
 }
 
 .copy-btn:hover{
-  background:#d84300;
+background:#d84300;
 }
 
 footer{
-  background:#111;
-  color:white;
-  text-align:center;
-  padding:25px 15px;
-  margin-top:30px;
+background:#111;
+color:white;
+text-align:center;
+padding:25px 15px;
+margin-top:30px;
 }
 
 .social{
-  margin-top:15px;
+margin-top:15px;
 }
 
 .social a{
-  display:inline-block;
-  color:white;
-  text-decoration:none;
-  background:#222;
-  padding:10px 15px;
-  border-radius:8px;
-  margin:5px;
+display:inline-block;
+color:white;
+text-decoration:none;
+background:#222;
+padding:10px 15px;
+border-radius:8px;
+margin:5px;
 }
 
 .social a:hover{
-  background:#f45100;
+background:#f45100;
 }
 
 @media(max-width:600px){
-  header{
-    padding:12px;
-  }
 
-  .logo{
-    font-size:20px;
-  }
-
-  .search input{
-    width:120px;
-  }
-
-  nav a{
-    margin:0 5px;
-    font-size:12px;
-  }
-
-  .page-title h1{
-    font-size:25px;
-  }
-
-  .title{
-    font-size:19px;
-  }
+header{
+padding:12px;
 }
+
+.logo{
+font-size:20px;
+}
+
+.search input{
+width:120px;
+}
+
+nav a{
+margin:0 4px;
+font-size:11px;
+}
+
+.page-title h1{
+font-size:25px;
+}
+
+.title{
+font-size:19px;
+}
+
+.content{
+padding:16px;
+}
+
+.prompt-text{
+font-size:13px;
+}
+
+}
+
 </style>
 </head>
 
@@ -245,62 +258,422 @@ footer{
 
 <header>
 
-  <div class="logo">NISHU EDITZ</div>
+<div class="logo">
+NISHU EDITZ
+</div>
 
-  <div class="search">
-    <input type="text" id="searchInput" placeholder="Search...">
-    <button onclick="searchPrompt()">🔍</button>
-  </div>
+<div class="search">
 
-  <div class="menu" onclick="alert('Nishu Editz Menu')">☰</div>
+<input
+type="text"
+id="searchInput"
+placeholder="Search..."
+onkeyup="searchPrompt()">
+
+<button onclick="searchPrompt()">
+🔍
+</button>
+
+</div>
+
+<div class="menu" onclick="menuOpen()">
+☰
+</div>
 
 </header>
 
+
 <nav>
-  <a href="index.html">HOME</a>
-  <a href="ai-photo.html">AI PHOTO</a>
-  <a href="ai-video.html">AI VIDEO</a>
-  <a href="capcut.html">CAPCUT</a>
-  <a href="vn.html">VN</a>
-  <a href="index.html#contact">CONTACT</a>
+
+<a href="index.html">HOME</a>
+<a href="ai-photo.html">AI PHOTO</a>
+<a href="ai-video.html">AI VIDEO</a>
+<a href="capcut.html">CAPCUT</a>
+<a href="vn.html">VN</a>
+<a href="index.html#contact">CONTACT</a>
+
 </nav>
 
 
 <div class="container">
 
 <div class="page-title">
-  <h1>🔥 AI Photo Prompts</h1>
-  <p>Trending cinematic AI photo prompts — Copy & Create</p>
+
+<h1>
+🔥 AI Photo Prompts
+</h1>
+
+<p>
+Trending cinematic AI photo prompts — Copy & Create
+</p>
+
 </div>
 
 
-<!-- ================= BOY PHOTO ================= -->
+<!-- PHOTO 1 -->
 
 <div class="card">
 
-  <img src="8e52b40f8ff051931c81144f9eb79642.jpg"
-       alt="Boy Cinematic AI Photo"
-       class="template-image">
+<img
+src="b32df72912d58e69b68a3e19da3a87fc.jpg"
+alt="Akash Floral AI Photo"
+class="template-image">
 
-  <div class="content">
+<div class="content">
 
-    <span class="tag">👦 BOY AI PHOTO</span>
+<span class="tag">
+👦 BOY AI PHOTO
+</span>
 
-    <div class="title">
-      Sunset Boy Cinematic Portrait
-    </div>
+<div class="title">
+Akash Floral Yellow Portrait
+</div>
 
-    <div class="info">
-      Ultra-realistic cinematic sunset portrait
-    </div>
+<div class="info">
+Luxury floral portrait with yellow traditional outfit
+</div>
 
-    <div class="prompt-box">
+<div class="prompt-box">
 
-      <div class="prompt-label">
-        📋 BOY PHOTO PROMPT
-      </div>
+<div class="prompt-label">
+📋 AKASH PHOTO PROMPT
+</div>
 
-      <div class="prompt-text">
+<div class="prompt-text">
+Create an ultra-realistic high-quality cinematic portrait using the uploaded reference photo as the primary identity reference.
+
+Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, skin tone, age and identity exactly as shown in the reference image.
+
+Create a stylish artistic portrait of a young Indian man wearing a bright yellow traditional kurta. Place the subject in an elegant floral composition surrounded by beautiful red roses, golden leaves and delicate butterflies.
+
+Use a warm cream and golden watercolor-style background with soft artistic floral details. Create a large detailed main portrait in the center with smaller stylish duplicate portraits arranged naturally around the composition.
+
+Use premium cinematic lighting, realistic facial details, sharp hair texture, natural skin texture and professional portrait photography quality.
+
+Add elegant handwritten-style text reading "Akash" near the lower portion of the artwork.
+
+Vertical 4:5 composition.
+
+Do not change the face or identity.
+No extra random people.
+No distorted hands.
+No deformed fingers.
+No blurry face.
+No cartoon face.
+No artificial-looking skin.
+No watermark.
+</div>
+
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Akash Prompt
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- PHOTO 2 -->
+
+<div class="card">
+
+<img
+src="b5b2dfb2ab41881140103be031694015.jpg"
+alt="Glitch Cinematic Boy AI Photo"
+class="template-image">
+
+<div class="content">
+
+<span class="tag">
+👦 GLITCH AI PHOTO
+</span>
+
+<div class="title">
+Glitch Effect Cinematic Portrait
+</div>
+
+<div class="info">
+Dark fashion portrait with digital glitch effect
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-label">
+📋 GLITCH PHOTO PROMPT
+</div>
+
+<div class="prompt-text">
+Create an ultra-realistic cinematic fashion portrait using the uploaded reference photo as the primary identity reference.
+
+Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, beard details, skin tone, age and identity exactly as shown in the reference image.
+
+Create a powerful modern fashion portrait of a stylish young man wearing a dark brown jacket over a black shirt and black sunglasses.
+
+Place the main subject on the right side of the composition while creating a large monochrome duplicate profile portrait behind him on the left.
+
+Add a dramatic digital glitch effect across the background and around the portrait, with horizontal RGB distortion lines, fragmented pixels and subtle cyan, pink and white digital light streaks.
+
+Use a clean white background combined with high-contrast black-and-white portrait elements.
+
+Create a premium editorial photography look with realistic skin texture, sharp facial details, cinematic lighting, dramatic depth and professional DSLR quality.
+
+Make the glitch effects look realistic and integrated into the photograph.
+
+Vertical 4:5 composition.
+
+Do not change the face or identity.
+Do not distort the eyes.
+No extra people.
+No deformed hands.
+No blurry face.
+No cartoon effect.
+No artificial skin.
+No watermark.
+</div>
+
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Glitch Prompt
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- PHOTO 3 -->
+
+<div class="card">
+
+<img
+src="29fb9710a5122c0f6507d84b4a184ca1.jpg"
+alt="Fire Cinematic Boy AI Photo"
+class="template-image">
+
+<div class="content">
+
+<span class="tag">
+🔥 FIRE AI PHOTO
+</span>
+
+<div class="title">
+Fire Cinematic Red Shirt Portrait
+</div>
+
+<div class="info">
+Dramatic orange fire background cinematic portrait
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-label">
+📋 FIRE PHOTO PROMPT
+</div>
+
+<div class="prompt-text">
+Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo as the primary identity reference.
+
+Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, beard, skin tone, age and identity exactly as shown in the reference image.
+
+Create a dramatic cinematic portrait of a stylish young man wearing a red open shirt over a white T-shirt, black sunglasses and dark trousers.
+
+The subject should stand confidently in a powerful orange fire environment. Surround the scene with realistic flames, glowing embers, smoke and warm fiery light.
+
+Create a large close-up portrait in the background and a smaller full-body version of the same person standing in the foreground holding a single red rose.
+
+Use intense orange and black cinematic color grading with realistic fire reflections on the face and clothes.
+
+Add dramatic rim lighting, volumetric smoke, glowing particles, sharp facial details and premium DSLR photography quality.
+
+The ground should have subtle reflections from the warm firelight.
+
+Vertical 4:5 composition.
+
+Do not change the face or identity.
+Do not change the hairstyle.
+No extra people.
+No distorted hands.
+No deformed fingers.
+No blurry face.
+No cartoon effect.
+No artificial-looking skin.
+No watermark.
+</div>
+
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Fire Prompt
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- PHOTO 4 -->
+
+<div class="card">
+
+<img
+src="24737839a37e1663675331a8c55e2.jpg"
+alt="Green Neon Cinematic AI Photo"
+class="template-image">
+
+<div class="content">
+
+<span class="tag">
+💚 NEON AI PHOTO
+</span>
+
+<div class="title">
+Green Neon Dark Fashion Portrait
+</div>
+
+<div class="info">
+Black outfit with glowing green neon smoke
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-label">
+📋 GREEN NEON PHOTO PROMPT
+</div>
+
+<div class="prompt-text">
+Create an ultra-realistic 8K cinematic fashion portrait using the uploaded reference photo as the primary identity reference.
+
+Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, skin tone, age and identity exactly as shown in the reference image.
+
+Create a stylish young man wearing an all-black oversized hoodie, black pants, black shoes, dark sunglasses and a thick silver chain.
+
+Create a dark black background surrounded by intense glowing green neon smoke and electric green light effects.
+
+Show a large cinematic close-up portrait in the background and a smaller full-body seated portrait of the same person in the foreground.
+
+The subject should have a confident and stylish expression.
+
+Use dramatic green rim lighting around the hair, shoulders and clothing. Add realistic neon reflections, atmospheric smoke, subtle glowing particles and deep shadows.
+
+Create a premium dark fashion photography look with sharp facial details, realistic skin texture, detailed clothing and professional DSLR quality.
+
+Use strong black and neon-green cinematic color grading.
+
+Vertical 4:5 composition.
+
+Do not change the face or identity.
+Do not distort the sunglasses.
+No extra people.
+No distorted hands.
+No deformed fingers.
+No blurry face.
+No cartoon effect.
+No artificial-looking skin.
+No watermark.
+</div>
+
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Green Neon Prompt
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- PHOTO 5 -->
+
+<div class="card">
+
+<img
+src="25f494ff4b813a984db8b09041b5ebf8.jpg"
+alt="Pink Splash Cinematic Boy AI Photo"
+class="template-image">
+
+<div class="content">
+
+<span class="tag">
+💗 PINK AI PHOTO
+</span>
+
+<div class="title">
+Pink Splash Fashion Portrait
+</div>
+
+<div class="info">
+Red-pink splash background cinematic fashion edit
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-label">
+📋 PINK SPLASH PHOTO PROMPT
+</div>
+
+<div class="prompt-text">
+Create an ultra-realistic 8K cinematic fashion portrait using the uploaded reference photo as the primary identity reference.
+
+Preserve the person's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, beard details, skin tone, age and identity exactly as shown in the reference image.
+
+Create a stylish young man wearing a light blue and white checkered overshirt over a plain white T-shirt, light gray cargo pants, white sneakers and stylish white sunglasses.
+
+Create a large detailed close-up portrait of the same person in the upper-right portion of the composition, while showing a smaller full-body version of him walking confidently in the lower-left area.
+
+Use a dramatic red and pink artistic splash background with paint-like textures, smoke, glowing light and dynamic particles.
+
+Create a premium fashion poster aesthetic with vibrant pink and red tones, realistic lighting, sharp facial details and professional DSLR photography quality.
+
+Add subtle reflections on the wet ground beneath the subject and cinematic depth of field.
+
+Vertical 4:5 composition.
+
+Do not change the face or identity.
+Do not change the hairstyle.
+No extra people.
+No distorted hands.
+No deformed fingers.
+No blurry face.
+No cartoon effect.
+No artificial-looking skin.
+No watermark.
+</div>
+
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Pink Prompt
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- PHOTO 6 -->
+
+<div class="card">
+
+<img
+src="8e52b40f8ff051931c81144f9eb79642.jpg"
+alt="Sunset Boy Cinematic AI Photo"
+class="template-image">
+
+<div class="content">
+
+<span class="tag">
+👦 BOY AI PHOTO
+</span>
+
+<div class="title">
+Sunset Boy Cinematic Portrait
+</div>
+
+<div class="info">
+Ultra-realistic cinematic sunset portrait
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-label">
+📋 BOY PHOTO PROMPT
+</div>
+
+<div class="prompt-text">
 Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo as the primary identity reference.
 
 Preserve the boy's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, skin tone, age and identity exactly as shown in the reference image.
@@ -320,46 +693,47 @@ No blurry face.
 No cartoon effect.
 No artificial-looking skin.
 No watermark.
-      </div>
+</div>
 
-      <button class="copy-btn"
-      onclick="copyPrompt(this)">
-      📋 Copy Boy Prompt
-      </button>
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Boy Prompt
+</button>
 
-    </div>
-
-  </div>
+</div>
+</div>
 </div>
 
 
-<!-- ================= GIRL PHOTO ================= -->
+<!-- PHOTO 7 -->
 
 <div class="card">
 
-  <img src="a5446e6b20f6170049c66f44d42ba074.jpg"
-       alt="Girl Cinematic AI Photo"
-       class="template-image">
+<img
+src="a5446e6b20f6170049c66f44d42ba074.jpg"
+alt="Water Splash Girl Cinematic AI Photo"
+class="template-image">
 
-  <div class="content">
+<div class="content">
 
-    <span class="tag">👩 GIRL AI PHOTO</span>
+<span class="tag">
+👩 GIRL AI PHOTO
+</span>
 
-    <div class="title">
-      Water Splash Girl Cinematic Portrait
-    </div>
+<div class="title">
+Water Splash Girl Cinematic Portrait
+</div>
 
-    <div class="info">
-      Ultra-realistic cinematic water splash portrait
-    </div>
+<div class="info">
+Ultra-realistic cinematic water splash portrait
+</div>
 
-    <div class="prompt-box">
+<div class="prompt-box">
 
-      <div class="prompt-label">
-        📋 GIRL PHOTO PROMPT
-      </div>
+<div class="prompt-label">
+📋 GIRL PHOTO PROMPT
+</div>
 
-      <div class="prompt-text">
+<div class="prompt-text">
 Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo as the primary identity reference.
 
 Preserve the girl's original face, facial structure, eyes, nose, lips, jawline, hairstyle, hair texture, skin tone, age and identity exactly as shown in the reference image.
@@ -382,16 +756,14 @@ No blurry face.
 No cartoon effect.
 No artificial-looking skin.
 No watermark.
-      </div>
+</div>
 
-      <button class="copy-btn"
-      onclick="copyPrompt(this)">
-      📋 Copy Girl Prompt
-      </button>
+<button class="copy-btn" onclick="copyPrompt(this)">
+📋 Copy Girl Prompt
+</button>
 
-    </div>
-
-  </div>
+</div>
+</div>
 </div>
 
 
@@ -400,23 +772,25 @@ No watermark.
 
 <footer>
 
-  <div>
-    © 2026 Nishu Editz — AI Photo & Video Editing
-  </div>
+<div>
+© 2026 Nishu Editz — AI Photo & Video Editing
+</div>
 
-  <div class="social">
+<div class="social">
 
-    <a href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
-       target="_blank">
-       📷 Instagram
-    </a>
+<a
+href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk"
+target="_blank">
+📷 Instagram
+</a>
 
-    <a href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv"
-       target="_blank">
-       ▶️ YouTube
-    </a>
+<a
+href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv"
+target="_blank">
+▶️ YouTube
+</a>
 
-  </div>
+</div>
 
 </footer>
 
@@ -425,44 +799,72 @@ No watermark.
 
 function copyPrompt(button){
 
-  const prompt =
-  button.parentElement.querySelector(".prompt-text").innerText;
+const prompt =
+button.parentElement
+.querySelector(".prompt-text")
+.innerText;
 
-  navigator.clipboard.writeText(prompt).then(function(){
+navigator.clipboard.writeText(prompt)
+.then(function(){
 
-    const oldText = button.innerText;
+const oldText =
+button.innerText;
 
-    button.innerText = "✅ Prompt Copied!";
+button.innerText =
+"✅ Prompt Copied!";
 
-    setTimeout(function(){
-      button.innerText = oldText;
-    },2000);
+setTimeout(function(){
 
-  });
+button.innerText =
+oldText;
+
+},2000);
+
+});
 
 }
 
 
 function searchPrompt(){
 
-  const input =
-  document.getElementById("searchInput").value.toLowerCase();
+const input =
+document.getElementById("searchInput")
+.value
+.toLowerCase();
 
-  const cards =
-  document.querySelectorAll(".card");
+const cards =
+document.querySelectorAll(".card");
 
-  cards.forEach(function(card){
+cards.forEach(function(card){
 
-    const text =
-    card.innerText.toLowerCase();
+const text =
+card.innerText.toLowerCase();
 
-    if(text.includes(input)){
-      card.style.display = "block";
-    }else{
-      card.style.display = "none";
-    }
+if(text.includes(input)){
 
-  });
+card.style.display="block";
+
+}else{
+
+card.style.display="none";
+
+}
+
+});
+
+}
+
+
+function menuOpen(){
+
+alert(
+"Nishu Editz Menu\n\n" +
+"AI Photo\n" +
+"AI Video\n" +
+"CapCut\n" +
+"VN\n" +
+"Contact Us"
+);
 
 }
 
