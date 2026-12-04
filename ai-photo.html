@@ -35,11 +35,13 @@ nav a:hover{color:#ff6a00}
 .prompt-text{font-size:14px;line-height:1.7;white-space:pre-wrap;color:#eee}
 .copy-btn{width:100%;margin-top:15px;padding:12px;border:0;border-radius:8px;background:#f45100;color:white;font-size:15px;font-weight:bold;cursor:pointer}
 .copy-btn:hover{background:#d84300}
+.copy-btn:active{transform:scale(.98)}
 footer{background:#111;color:white;text-align:center;padding:25px 15px;margin-top:30px}
 .social{margin-top:15px}
 .social a{display:inline-block;color:white;text-decoration:none;background:#222;padding:10px 15px;border-radius:8px;margin:5px}
 .social a:hover{background:#f45100}
 .no-result{text-align:center;padding:25px;color:#777;display:none}
+
 @media(max-width:600px){
 header{padding:12px}
 .logo{font-size:19px}
@@ -59,10 +61,12 @@ nav a{margin:0 5px;font-size:11px}
 
 <header>
 <div class="logo">NISHU EDITZ</div>
+
 <div class="search">
-<input type="text" id="searchInput" placeholder="Search..." onkeyup="searchPrompt()">
+<input type="text" id="searchInput" placeholder="Search..." oninput="searchPrompt()">
 <button onclick="searchPrompt()">🔍</button>
 </div>
+
 <div class="menu" onclick="menuOpen()">☰</div>
 </header>
 
@@ -440,8 +444,8 @@ No watermark.</div>
 <footer>
 <h2>NISHU EDITZ</h2>
 <p>AI Photo Editing • AI Video Editing • Trending Prompts</p>
+
 <div class="social">
 <a href="https://www.instagram.com/nishuvlogs836?dmpr=dWpjazJpeWZtczVk" target="_blank" rel="noopener">📸 Instagram</a>
 <a href="https://youtube.com/@nishushorts2.0?si=dMLJfAW-9x_-Xfzv" target="_blank" rel="noopener">▶ YouTube</a>
-</div>
-<p style="margin-top:18px;font-size:1
+<
