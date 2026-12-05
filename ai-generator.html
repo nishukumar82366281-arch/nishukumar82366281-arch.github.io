@@ -1,1 +1,185 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Photo Generator - Nishu Editz</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#111;color:white;
+}
+header{
+ background:#f45100;
+ padding:18px;
+ text-align:center;
+ font-size:23px;
+ font-weight:bold;
+}
+.container{
+ max-width:600px;
+ margin:auto;
+ padding:18px;
+}
+h2{color:#ff6500;text-align:center}
+.card{
+ background:#222;
+ padding:18px;
+ border-radius:15px;
+ margin-bottom:18px;
+}
+.upload{
+ border:2px dashed #ff6500;
+ border-radius:12px;
+ padding:25px 10px;
+ text-align:center;
+ cursor:pointer;
+}
+input[type=file]{display:none}
+#preview{
+ width:100%;
+ max-height:350px;
+ object-fit:contain;
+ display:none;
+ margin-top:15px;
+ border-radius:12px;
+}
+textarea{
+ width:100%;
+ min-height:120px;
+ padding:13px;
+ border-radius:10px;
+ border:1px solid #555;
+ background:#151515;
+ color:white;
+ font-size:16px;
+}
+button{
+ border:0;
+ border-radius:10px;
+ padding:14px;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+}
+.orange{
+ background:#ff6500;color:white;
+ width:100%;margin-top:12px;
+}
+.style{
+ background:#333;color:white;
+ margin:5px 2px;
+}
+.style:focus{background:#ff6500}
+.note{
+ color:#bbb;
+ font-size:13px;
+ line-height:1.5;
+}
+a{color:#ff6500}
+</style>
+</head>
+<body>
+
+<header>🔥 NISHU EDITZ</header>
+
+<div class="container">
+<h2>✨ AI PHOTO GENERATOR</h2>
+
+<div class="card">
+<h3>📸 Upload Your Photo</h3>
+
+<label class="upload" for="photo">
+  <span>＋ Select Your Photo</span>
+  <p class="note">अपनी Gallery से फोटो चुनें</p>
+</label>
+
+<input type="file" id="photo" accept="image/*">
+<img id="preview" alt="Photo Preview">
+</div>
+
+<div class="card">
+<h3>🎨 Choose Photo Style</h3>
+<button class="style" onclick="setStyle('Royal cinematic portrait, luxury outfit, dramatic lighting')">Royal</button>
+<button class="style" onclick="setStyle('Cinematic portrait, dramatic background, DSLR quality')">Cinematic</button>
+<button class="style" onclick="setStyle('A stylish portrait with a beautiful white lion')">Lion</button>
+<button class="style" onclick="setStyle('Professional model photoshoot, premium fashion look')">Model</button>
+<button class="style" onclick="setStyle('Beautiful bike photoshoot, cinematic atmosphere')">Bike</button>
+<button class="style" onclick="setStyle('Romantic couple portrait, beautiful cinematic background')">Couple</button>
+</div>
+
+<div class="card">
+<h3>✍️ Write Your AI Prompt</h3>
+<textarea id="prompt" placeholder="Describe the photo you want to create..."></textarea>
+
+<button class="orange" onclick="copyPrompt()">📋 Copy Prompt</button>
+<button class="orange" onclick="generate()">✨ Generate AI Photo</button>
+
+<p class="note" id="status">
+AI generation service अभी कनेक्ट नहीं है। इसे जोड़ने के बाद ही नई AI फोटो बनेगी।
+</p>
+</div>
+
+<p style="text-align:center">
+<a href="index.html">← Back to Nishu Editz Home</a>
+</p>
+</div>
+
+<script>
+const photo = document.getElementById("photo");
+const preview = document.getElementById("preview");
+
+photo.addEventListener("change", function(){
+ const file = this.files[0];
+ if(!file) return;
+
+ if(!file.type.startsWith("image/")){
+  alert("कृपया फोटो चुनें");
+  return;
+ }
+
+ const reader = new FileReader();
+ reader.onload = function(e){
+  preview.src = e.target.result;
+  preview.style.display = "block";
+ };
+ reader.readAsDataURL(file);
+});
+
+function setStyle(style){
+ document.getElementById("prompt").value = style;
+}
+
+async function copyPrompt(){
+ const text = document.getElementById("prompt").value;
+ if(!text.trim()){
+  alert("पहले Prompt लिखें");
+  return;
+ }
+ try{
+  await navigator.clipboard.writeText(text);
+  alert("Prompt Copied!");
+ }catch(e){
+  alert("Copy नहीं हुआ। Prompt को manually copy करें।");
+ }
+}
+
+function generate(){
+ if(!photo.files.length){
+  alert("पहले अपनी फोटो Upload करें");
+  return;
+ }
+ if(!document.getElementById("prompt").value.trim()){
+  alert("पहले AI Prompt लिखें");
+  return;
+ }
+ alert("तुम्हारी फोटो और Prompt तैयार हैं। असली AI फोटो बनाने के लिए सुरक्षित AI API जोड़ना बाकी है।");
+}
+</script>
+
+</body>
+  </html>
+  
